@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="LabSphere Journal — Exploring Science. Sharing Knowledge. Scientific insights, analytical methods, and laboratory perspectives.">
+  <title>Blog | LabSphere Scientific Research &amp; Laboratory Solutions</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Sora & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Sora:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Shared LabSphere Stylesheets + Blog Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/blog.css">
+
+  <!-- Apply saved theme & direction before paint -->
+  <script src="js/theme.js"></script>
+  <script src="js/direction.js"></script>
+</head>
+
+<body>
+  <!-- Page Loader -->
+  <div class="ls-page-loader" id="lsPageLoader" aria-hidden="true">
+    <div class="ls-loader-orbit"></div>
+  </div>
+
+  <!-- Reusable Navbar Mount (Blog Active) -->
+  <div id="ls-navbar-mount" data-active-page="blog"></div>
+
+  <main>
+    <!-- ================================================================
+         Section 1: Blog Hero – Scientific Knowledge & Insights
+         ================================================================ -->
+    <section class="lsb-hero" id="blog-hero">
+      <div class="ls-hero-grid-overlay" aria-hidden="true"></div>
+      <canvas class="ls-hero-particles" id="lsHeroParticles" aria-hidden="true"></canvas>
+
+      <div class="container position-relative" style="z-index: 3;">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+
+
+            <div class="ls-hero-pill">
+              <span class="ls-pulse-dot" aria-hidden="true"></span>
+              <span>LABSPHERE JOURNAL</span>
+            </div>
+
+            <h1 class="lsb-hero-title">
+              Exploring Science. <span class="ls-gradient-text">Sharing Knowledge.</span>
+            </h1>
+
+            <p class="ls-hero-desc">
+              Discover scientific perspectives, laboratory insights and analytical knowledge that help researchers,
+              professionals and curious minds understand the science behind testing and investigation.
+            </p>
+
+            <div class="d-flex flex-wrap align-items-center gap-3">
+              <a href="#latest-articles" class="ls-btn ls-btn-primary">
+                <span>Explore Latest Articles</span>
+                <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+              <span class="small" style="color:#A8C2D4;font-family:var(--font-heading);letter-spacing:0.08em;">RESEARCH
+                &bull; KNOWLEDGE &bull; DISCOVERY</span>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="lsb-hero-frame">
+              <img src="assets/images/research-featured.jpg" alt="Scientific optical research at LabSphere">
+              <div class="ls-scan-line" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 2: Featured Article
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid" id="featured-article" data-ls-deco="orbit">
+      <div class="container">
+        <div class="row mb-4 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow">EDITOR'S FEATURE</span>
+            <h2 class="ls-section-title mb-0">Insights Worth Exploring.</h2>
+          </div>
+        </div>
+
+        <article class="lsb-featured-card ls-reveal">
+          <div class="row g-0 align-items-stretch">
+            <div class="col-lg-6">
+              <div class="lsb-featured-media">
+                <img src="assets/images/service-chemical.jpg" alt="Chemical analysis in modern scientific research">
+              </div>
+            </div>
+            <div class="col-lg-6 d-flex align-items-center">
+              <div class="lsb-featured-body">
+                <div class="d-flex align-items-center gap-3 mb-3">
+                  <span class="ls-category-tag mb-0">Chemical Analysis</span>
+                  <span class="lsb-read-time">5 min read</span>
+                </div>
+                <h3 class="h2 mb-3">Understanding the Role of Chemical Analysis in Modern Scientific Research</h3>
+                <p class="ls-section-desc mb-4">
+                  Chemical analysis provides a structured way to examine the composition and properties of substances.
+                  Explore how analytical investigation contributes to scientific understanding and laboratory
+                  evaluation.
+                </p>
+                <a href="blog-details.html?id=chemical-analysis-modern-research" class="ls-btn ls-btn-primary">
+                  <span>Read Full Article</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 3 & 4: Categories + Latest Scientific Articles
+         ================================================================ -->
+    <section class="ls-section ls-section-ice" id="latest-articles">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-4 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">EXPLORE BY TOPIC</span>
+            <h2 class="ls-section-title mb-2">Find the Science That Interests You.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="ls-section-desc mb-0">
+              Explore articles that explain analytical methods, laboratory practices, material evaluation and
+              environmental investigations.
+            </p>
+          </div>
+        </div>
+
+        <!-- Category Filters & Search -->
+        <div class="lsb-filter-bar ls-reveal">
+          <div class="lsb-cat-scroll" role="tablist" aria-label="Blog Categories">
+            <button type="button" class="lsb-cat-btn is-active" data-lsb-cat="All Articles">All Articles</button>
+            <button type="button" class="lsb-cat-btn" data-lsb-cat="Chemical Analysis">Chemical Analysis</button>
+            <button type="button" class="lsb-cat-btn" data-lsb-cat="Material Science">Material Science</button>
+            <button type="button" class="lsb-cat-btn" data-lsb-cat="Environmental Research">Environmental
+              Research</button>
+            <button type="button" class="lsb-cat-btn" data-lsb-cat="Laboratory Insights">Laboratory Insights</button>
+            <button type="button" class="lsb-cat-btn" data-lsb-cat="Scientific Research">Scientific Research</button>
+          </div>
+
+          <div class="lsb-search-wrap">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input type="search" class="lsb-search-input" id="lsbSearchInput" placeholder="Search articles, topics..."
+              aria-label="Search blog articles">
+          </div>
+        </div>
+
+        <div class="mb-4 ls-reveal">
+          <span class="ls-eyebrow">LATEST ARTICLES</span>
+          <h3 class="h2 mb-0">Knowledge From the World of Laboratory Science.</h3>
+        </div>
+
+        <!-- Dynamic Articles Grid -->
+        <div class="row g-4" id="lsbArticlesGrid"></div>
+
+        <!-- No Results State -->
+        <div class="text-center py-5 d-none" id="lsbNoResults">
+          <h4 class="mb-2">No Matching Articles Found</h4>
+          <p class="text-secondary mb-3">Try adjusting your search keywords or selecting a different topic category.</p>
+          <button type="button" class="ls-btn ls-btn-outline-teal" id="lsbResetFilters">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 5: Scientific Topics – Editorial Spotlight
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid" id="editorial-spotlight" data-ls-deco="nodes">
+      <div class="container">
+        <div class="row mb-5 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow">SCIENCE IN FOCUS</span>
+            <h2 class="ls-section-title mb-0">Looking Deeper Into Scientific Questions.</h2>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-5 ls-reveal">
+            <article class="lsb-spotlight-card h-100" data-lsb-spotlight-cat="Chemical Analysis">
+              <img src="assets/images/blog-chemical.jpg" alt="Chemical Investigation spotlight">
+              <div class="lsb-spotlight-overlay">
+                <span class="ls-category-tag">Chemical Analysis</span>
+                <h3>Chemical Investigation</h3>
+                <p>Understanding substances through composition, purity and analytical examination.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 ls-reveal">
+            <article class="lsb-spotlight-card h-100" data-lsb-spotlight-cat="Material Science">
+              <img src="assets/images/blog-material.jpg" alt="Material Understanding spotlight">
+              <div class="lsb-spotlight-overlay">
+                <span class="ls-category-tag">Material Science</span>
+                <h3>Material Understanding</h3>
+                <p>Exploring the characteristics and physical behaviour of materials.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-3 ls-reveal">
+            <article class="lsb-spotlight-card h-100" data-lsb-spotlight-cat="Environmental Research">
+              <img src="assets/images/blog-environmental.jpg" alt="Environmental Assessment spotlight">
+              <div class="lsb-spotlight-overlay">
+                <span class="ls-category-tag">Environmental Research</span>
+                <h3>Environmental Assessment</h3>
+                <p>Examining environmental samples to support scientific understanding.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 6: Research Knowledge & Newsletter
+         ================================================================ -->
+    <section class="ls-section ls-section-ice" id="blog-newsletter">
+      <div class="container">
+        <div class="lsb-newsletter-band ls-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <span class="ls-eyebrow ls-eyebrow-light">STAY CURIOUS</span>
+              <h2 class="ls-section-title mb-3">Keep Exploring the Science Behind Every Discovery.</h2>
+              <p class="mb-0">
+                Stay connected with scientific perspectives, laboratory insights and new educational content from
+                LabSphere.
+              </p>
+            </div>
+            <div class="col-lg-5">
+              <form id="lsbNewsletterForm" novalidate>
+                <div class="d-flex flex-column flex-sm-row gap-2">
+                  <input type="email" class="ls-newsletter-input flex-grow-1" id="lsbNewsletterEmail"
+                    placeholder="Enter your email address" aria-label="Email address" required>
+                  <button type="submit" class="ls-btn ls-btn-primary">Subscribe</button>
+                </div>
+                <div id="lsbNewsletterFeedback" class="small mt-2" aria-live="polite"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 7: Final CTA
+         ================================================================ -->
+    <section class="ls-section" id="blog-cta" data-ls-deco="cta-net">
+      <div class="container">
+        <div class="ls-cta-band ls-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="ls-eyebrow ls-eyebrow-light">CONNECT WITH LABSPHERE</span>
+              <h2>Have a Scientific Topic in Mind?</h2>
+              <p>
+                Explore our laboratory services, learn more about our scientific approach or connect with LabSphere to
+                discuss your research and testing enquiries.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="service.html" class="ls-btn ls-btn-primary">
+                  <span>Explore Laboratory Services</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="contact.html" class="ls-btn ls-btn-outline-light">
+                  <span>Contact Our Team</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="ls-cta-illustration">
+                <div class="ls-tube-stage">
+                  <span class="ls-tube-orbit" aria-hidden="true"></span>
+                  <span class="ls-tube-halo" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--1" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--2" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--3" aria-hidden="true"></span>
+                  <div class="ls-tube-medallion">
+                    <img src="assets/images/test-tube.png" alt="Laboratory sample test tube" class="ls-tube-img">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer Mount -->
+  <div id="ls-footer-mount"></div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="ls-back-to-top" id="lsBackToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Reusable Components & Controllers -->
+  <script src="js/testing-request.js"></script>
+  <script src="components/navbar.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/blog-data.js"></script>
+  <script src="js/blog.js"></script>
+</body>
+
+</html>

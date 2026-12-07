@@ -1,0 +1,329 @@
+/* ==========================================================================
+   LabSphere - Equipment Page Styles
+   ========================================================================== */
+
+/* Section 1: Equipment Hero */
+.lse-hero {
+  position: relative;
+  min-height: var(--hero-min-height);
+  display: flex;
+  align-items: center;
+  padding-top: var(--hero-pad-top);
+  padding-bottom: var(--hero-pad-bottom);
+  background: linear-gradient(135deg, #061421 0%, #102D46 54%, #087F8C 100%);
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.lse-hero-title {
+  font-size: clamp(2.25rem, 4.2vw, 3.85rem);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.1;
+  margin-bottom: 1.35rem;
+}
+
+.lse-hero-frame {
+  position: relative;
+  border-radius: 26px 74px 26px 74px;
+  overflow: hidden;
+  border: 1px solid rgba(69, 184, 176, 0.42);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.45);
+  aspect-ratio: 16 / 10.5;
+  background: var(--ls-navy);
+}
+
+[dir="rtl"] .lse-hero-frame {
+  border-radius: 74px 26px 74px 26px;
+}
+
+.lse-hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Section 2: Inside Our Laboratory */
+.lse-lab-frame {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  aspect-ratio: 4 / 3.4;
+}
+
+.lse-lab-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lse-cap-num-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.9rem 1.15rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  color: var(--text-primary);
+  transition: var(--transition-smooth);
+}
+
+.lse-cap-num-item:hover {
+  border-color: var(--ls-teal);
+  transform: translateX(5px);
+}
+
+[dir="rtl"] .lse-cap-num-item:hover {
+  transform: translateX(-5px);
+}
+
+.lse-cap-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--ls-teal), var(--ls-aqua));
+  color: #FFFFFF;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+/* Section 3: Four Equipment Category Cards */
+.lse-cat-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition-smooth);
+}
+
+.lse-cat-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--ls-teal);
+  box-shadow: var(--shadow-card);
+}
+
+.lse-cat-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: var(--bg-surface-alt);
+}
+
+.lse-cat-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.lse-cat-card:hover .lse-cat-media img {
+  transform: scale(1.07);
+}
+
+.lse-cat-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+}
+
+.lse-cat-pills span {
+  font-size: 0.76rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 50px;
+  background: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+/* Section 4: Complete Equipment Collection */
+.lse-item-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition-smooth);
+}
+
+.lse-item-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--ls-teal);
+  box-shadow: var(--shadow-card);
+}
+
+[data-theme="dark"] .lse-item-card:hover {
+  border-color: var(--ls-aqua);
+}
+
+.lse-item-media {
+  position: relative;
+  aspect-ratio: 16 / 10.5;
+  overflow: hidden;
+  background: var(--bg-surface-alt);
+}
+
+.lse-item-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.lse-item-card:hover .lse-item-media img {
+  transform: scale(1.07);
+}
+
+.lse-item-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.lse-item-app {
+  font-size: 0.82rem;
+  color: var(--ls-teal);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+[data-theme="dark"] .lse-item-app {
+  color: var(--ls-aqua);
+}
+
+/* Section 5: Featured Equipment Spotlight */
+.lse-spot-row {
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  margin-bottom: 2rem;
+}
+
+.lse-spot-img {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 10.5;
+  box-shadow: var(--shadow-soft);
+}
+
+.lse-spot-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.lse-spot-row:hover .lse-spot-img img {
+  transform: scale(1.05);
+}
+
+.lse-spot-num {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 4.5vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--ls-teal);
+  margin-bottom: 0.75rem;
+}
+
+[data-theme="dark"] .lse-spot-num {
+  -webkit-text-stroke-color: var(--ls-aqua);
+}
+
+/* Section 6: Equipment & Laboratory Services Connection */
+.lse-conn-section {
+  background: linear-gradient(160deg, #081B2B 0%, #102D46 65%, #0B253A 100%);
+  color: #FFFFFF;
+}
+
+.lse-conn-section h2,
+.lse-conn-section h3 {
+  color: #FFFFFF;
+}
+
+.lse-conn-card {
+  padding: 1.65rem;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(69, 184, 176, 0.24);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition-smooth);
+}
+
+.lse-conn-card:hover {
+  background: rgba(69, 184, 176, 0.14);
+  border-color: var(--ls-aqua);
+  transform: translateY(-4px);
+}
+
+.lse-conn-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.4rem;
+  display: grid;
+  gap: 0.45rem;
+  color: #C4D6E4;
+  font-size: 0.92rem;
+  flex: 1;
+}
+
+.lse-conn-list li::before {
+  content: "• ";
+  color: var(--ls-aqua);
+}
+
+/* Section 7: Workflow */
+.lse-wf-step {
+  position: relative;
+  padding: 1.65rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  height: 100%;
+  transition: var(--transition-smooth);
+}
+
+.lse-wf-step:hover {
+  border-color: var(--ls-teal);
+  transform: translateY(-4px);
+}
+
+/* Equipment Modal Image */
+.lse-modal-img {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 1.25rem;
+  background: var(--bg-surface-alt);
+}
+
+.lse-modal-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+

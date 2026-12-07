@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="LabSphere — Advancing Science Through Precision & Innovation. Advanced laboratory testing, scientific investigation, and analytical solutions.">
+  <title>LabSphere | Scientific Research &amp; Laboratory Solutions</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Sora & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Sora:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- LabSphere Stylesheets -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Apply saved theme & direction before paint -->
+  <script src="js/theme.js"></script>
+  <script src="js/direction.js"></script>
+</head>
+
+<body>
+  <!-- Page Loader -->
+  <div class="ls-page-loader" id="lsPageLoader" aria-hidden="true">
+    <div class="ls-loader-orbit"></div>
+  </div>
+
+  <!-- Reusable Navbar Mount -->
+  <div id="ls-navbar-mount" data-active-page="home1"></div>
+
+  <main>
+    <!-- ================================================================
+         Section 1: Hero – Scientific Innovation
+         ================================================================ -->
+    <section class="ls-hero" id="hero">
+      <div class="ls-hero-bg" id="lsHeroParallax">
+        <img src="assets/images/hero-lab.jpg"
+          alt="Scientists working in a modern LabSphere analytical research laboratory">
+      </div>
+      <div class="ls-hero-overlay"></div>
+      <div class="ls-hero-grid-overlay"></div>
+      <canvas class="ls-hero-particles" id="lsHeroParticles" aria-hidden="true"></canvas>
+
+      <div class="container ls-hero-content">
+        <div class="row align-items-center g-5">
+          <!-- Left Content -->
+          <div class="col-lg-6">
+            <div class="ls-hero-pill">
+              <span class="ls-pulse-dot" aria-hidden="true"></span>
+              <span>SCIENTIFIC EXCELLENCE &bull; PRECISION &bull; DISCOVERY</span>
+            </div>
+
+            <h1 class="ls-hero-title">
+              Where Scientific <span class="ls-gradient-text">Discovery Meets Precision.</span>
+            </h1>
+
+            <p class="ls-hero-desc">
+              Empowering industries, researchers and innovators through advanced laboratory testing, scientific
+              investigation and reliable analytical solutions.
+            </p>
+
+            <div class="ls-hero-actions">
+              <a href="#services" class="ls-btn ls-btn-primary">
+                <span>Explore Our Services</span>
+                <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+              <button type="button" class="ls-btn ls-btn-outline-light" data-ls-open-testing>
+                <span>Submit Testing Request</span>
+              </button>
+            </div>
+
+            <div class="ls-hero-credibility">
+              <span>Precision-Driven Research</span>
+              <span class="ls-sep">|</span>
+              <span>Advanced Laboratory Facilities</span>
+              <span class="ls-sep">|</span>
+              <span>Reliable Testing Solutions</span>
+            </div>
+          </div>
+
+          <!-- Right Visual & Translucent Scientific Panel -->
+          <div class="col-lg-6">
+            <div class="ls-hero-visual-wrap">
+              <!-- Decorative Molecular Structure SVG -->
+              <svg class="ls-hero-molecule" viewBox="0 0 140 140" fill="none" aria-hidden="true">
+                <circle cx="70" cy="24" r="7" stroke="currentColor" stroke-width="2" />
+                <circle cx="114" cy="64" r="6" stroke="currentColor" stroke-width="2" />
+                <circle cx="94" cy="112" r="8" stroke="currentColor" stroke-width="2" />
+                <circle cx="38" cy="96" r="6" stroke="currentColor" stroke-width="2" />
+                <circle cx="28" cy="48" r="5" stroke="currentColor" stroke-width="2" />
+                <path d="M70 31L108 60M111 70L98 105M86 111L44 98M36 90L29 53M33 45L64 27" stroke="currentColor"
+                  stroke-width="1.4" stroke-dasharray="4 3" />
+              </svg>
+
+              <div class="ls-hero-frame">
+                <img src="assets/images/hero-lab.jpg" alt="Advanced scientific equipment and microscopy at LabSphere">
+                <div class="ls-scan-line" aria-hidden="true"></div>
+                <div class="ls-orbital-ring" aria-hidden="true"></div>
+              </div>
+
+              <div class="ls-data-panel">
+                <div class="ls-data-panel-header">
+                  <span>Analytical Telemetry</span>
+                  <span class="ls-pulse-dot" aria-hidden="true"></span>
+                </div>
+                <div class="ls-data-metrics">
+                  <div class="ls-data-metric">
+                    <span>Sample Analysis</span>
+                    <strong>Active Workflow</strong>
+                  </div>
+                  <div class="ls-data-metric">
+                    <span>Testing Precision</span>
+                    <strong>Controlled</strong>
+                  </div>
+                  <div class="ls-data-metric">
+                    <span>Research Focus</span>
+                    <strong>Multi-Domain</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 2: Laboratory Expertise / Introduction
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid ls-deco-host" id="about">
+      <!-- Scientific Neural-Network & Geometric Backdrop -->
+      <svg class="ls-sec-net ls-sec-net--about" viewBox="0 0 600 420" fill="none" aria-hidden="true">
+        <path d="M40 90 L180 45 L320 130 L490 60 L560 190" stroke="currentColor" stroke-width="1.2"
+          stroke-dasharray="5 5" />
+        <path d="M180 45 L140 220 L310 290 L490 60" stroke="currentColor" stroke-width="1" stroke-dasharray="4 4" />
+        <circle cx="40" cy="90" r="4" fill="currentColor" />
+        <circle cx="180" cy="45" r="5" fill="currentColor" />
+        <circle cx="320" cy="130" r="4" fill="currentColor" />
+        <circle cx="490" cy="60" r="5" fill="currentColor" />
+        <circle cx="140" cy="220" r="4" fill="currentColor" />
+        <circle cx="310" cy="290" r="4.5" fill="currentColor" />
+      </svg>
+      <span class="ls-geo-ring ls-geo-ring--1" aria-hidden="true"></span>
+      <span class="ls-geo-hex ls-geo-hex--1" aria-hidden="true"></span>
+      <div class="container position-relative" style="z-index: 1;">
+        <div class="row align-items-center g-5">
+          <!-- Left Image & Badge -->
+          <div class="col-lg-6 ls-reveal">
+            <div class="ls-about-visual">
+              <div class="ls-about-hex-stage">
+                <!-- Decorative Floating Hexagons -->
+                <span class="ls-hex-dec ls-hex-dec--navy-top" aria-hidden="true"></span>
+                <span class="ls-hex-dec ls-hex-dec--teal-top" aria-hidden="true"></span>
+                <span class="ls-hex-dec ls-hex-dec--navy-bottom" aria-hidden="true"></span>
+
+                <!-- Main Hexagonal Image Container -->
+                <div class="ls-about-hex-wrap">
+                  <div class="ls-about-hex-frame">
+                    <img src="assets/images/about-scientist.jpg"
+                      alt="Scientist conducting precision laboratory sample analysis">
+                  </div>
+                </div>
+
+                <!-- Overlapping Circular Badge -->
+                <div class="ls-about-circle-badge">
+                  <div class="ls-about-circle-inner">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                      aria-hidden="true">
+                      <path d="M9 3h6M10 3v6l-5.2 9.4A2 2 0 0 0 6.5 21h11a2 2 0 0 0 1.7-2.6L14 9V3" />
+                      <path d="M7.5 16h9" />
+                    </svg>
+                    <div class="ls-about-badge-text">Driven by Scientific Excellence</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Content -->
+          <div class="col-lg-6 ls-reveal">
+            <span class="ls-eyebrow">ABOUT LABSPHERE</span>
+            <h2 class="ls-section-title">Science That Powers Better Decisions.</h2>
+            <p class="ls-section-desc">
+              At LabSphere, we bring together scientific expertise, advanced laboratory technologies and precise testing
+              methodologies to support research and industrial innovation. Our approach combines analytical accuracy,
+              systematic investigation and dependable results.
+            </p>
+
+            <div class="ls-highlight-list">
+              <div class="ls-highlight-item">
+                <span class="ls-highlight-dot">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </span>
+                <span>Research-Focused Expertise</span>
+              </div>
+              <div class="ls-highlight-item">
+                <span class="ls-highlight-dot">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </span>
+                <span>Advanced Testing Capabilities</span>
+              </div>
+              <div class="ls-highlight-item">
+                <span class="ls-highlight-dot">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </span>
+                <span>Quality-Driven Processes</span>
+              </div>
+            </div>
+
+            <a href="about.html" class="ls-btn ls-btn-primary">
+              <span>Discover Our Laboratory</span>
+              <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 3: Laboratory Services
+         ================================================================ -->
+    <section class="ls-section ls-section-ice ls-deco-host" id="services">
+      <svg class="ls-sec-net ls-sec-net--services" viewBox="0 0 800 400" fill="none" aria-hidden="true">
+        <path d="M60 80 C 240 20, 360 220, 540 120 S 700 260, 760 160" stroke="currentColor" stroke-width="1.3"
+          stroke-dasharray="6 5" />
+        <circle cx="60" cy="80" r="4.5" fill="currentColor" />
+        <circle cx="310" cy="126" r="5" fill="currentColor" />
+        <circle cx="540" cy="120" r="4.5" fill="currentColor" />
+        <circle cx="760" cy="160" r="4" fill="currentColor" />
+      </svg>
+      <div class="container position-relative" style="z-index: 1;">
+        <div class="row justify-content-between align-items-end mb-5 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">WHAT WE DO</span>
+            <h2 class="ls-section-title mb-2">Specialized Testing. Meaningful Results.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="ls-section-desc mb-0">
+              Explore our laboratory capabilities designed to support scientific research, material evaluation and
+              environmental assessment.
+            </p>
+          </div>
+        </div>
+
+        <div class="ls-services-grid">
+          <!-- Card 1: Chemical Analysis (Featured Wide) -->
+          <article class="ls-service-card ls-service-card--featured ls-reveal">
+            <div class="ls-service-media">
+              <img src="assets/images/service-chemical.jpg"
+                alt="Chemical analysis with precision micropipette and chromatography vials">
+            </div>
+            <div class="ls-service-body">
+              <div class="ls-service-accent-line"></div>
+              <div class="ls-service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M10 2v7.31L4.6 18.6A2 2 0 0 0 6.3 21.5h11.4a2 2 0 0 0 1.7-2.9L14 9.31V2" />
+                  <path d="M8.5 2h7" />
+                  <path d="M7 16h10" />
+                </svg>
+              </div>
+              <h3>Chemical Analysis</h3>
+              <p>Investigating chemical composition, purity and properties through advanced analytical methods.</p>
+              <a href="service.html" class="ls-service-link">
+                <span>View Service</span>
+                <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2: Material Testing (Tall) -->
+          <article class="ls-service-card ls-service-card--tall ls-reveal">
+            <div class="ls-service-media">
+              <img src="assets/images/service-material.jpg"
+                alt="Material testing fixture evaluating metallic and polymer specimen">
+            </div>
+            <div class="ls-service-body">
+              <div class="ls-service-accent-line"></div>
+              <div class="ls-service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                  <polyline points="2 17 12 22 22 17" />
+                  <polyline points="2 12 12 17 22 12" />
+                </svg>
+              </div>
+              <h3>Material Testing</h3>
+              <p>Evaluating material characteristics, strength, performance and durability.</p>
+              <a href="service.html" class="ls-service-link">
+                <span>View Service</span>
+                <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3: Environmental Testing (Horizontal Split) -->
+          <article class="ls-service-card ls-service-card--split ls-reveal">
+            <div class="ls-service-media">
+              <img src="assets/images/service-environmental.jpg"
+                alt="Environmental testing of water and soil specimens">
+            </div>
+            <div class="ls-service-body">
+              <div class="ls-service-accent-line"></div>
+              <div class="ls-service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z" />
+                </svg>
+              </div>
+              <h3>Environmental Testing</h3>
+              <p>Supporting environmental assessment through water, soil and related sample testing.</p>
+              <a href="service.html" class="ls-service-link">
+                <span>View Service</span>
+                <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4: Sample Analysis (Dark Navy Accent Card) -->
+          <article class="ls-service-card ls-service-card--accent ls-reveal">
+            <div class="ls-service-media">
+              <img src="assets/images/service-sample.jpg"
+                alt="Structured sample preparation and barcoded laboratory vials">
+            </div>
+            <div class="ls-service-body">
+              <div class="ls-service-accent-line"></div>
+              <div class="ls-service-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                </svg>
+              </div>
+              <h3>Sample Analysis</h3>
+              <p>Examining submitted samples through structured preparation, testing and analytical evaluation.</p>
+              <a href="service.html" class="ls-service-link">
+                <span>View Service</span>
+                <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 4: Why Choose LabSphere
+         ================================================================ -->
+    <section class="ls-section ls-advantage-section" id="advantage">
+      <div class="ls-advantage-glow" aria-hidden="true"></div>
+      <div class="container position-relative">
+        <div class="row mb-5 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow ls-eyebrow-light">THE LABSPHERE ADVANTAGE</span>
+            <h2 class="ls-section-title mb-0">Built on Accuracy. Driven by Discovery.</h2>
+          </div>
+        </div>
+
+        <div class="ls-advantage-timeline">
+          <div class="ls-advantage-row ls-reveal">
+            <div class="ls-advantage-num">01</div>
+            <div>
+              <h3 class="h4 mb-2">Scientific Expertise</h3>
+              <p>Knowledge-led approaches to complex testing and research requirements.</p>
+            </div>
+            <div class="ls-advantage-indicator" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="3" />
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="ls-advantage-row ls-reveal">
+            <div class="ls-advantage-num">02</div>
+            <div>
+              <h3 class="h4 mb-2">Advanced Infrastructure</h3>
+              <p>Modern laboratory equipment supporting a wide range of analytical needs.</p>
+            </div>
+            <div class="ls-advantage-indicator" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M9 9h6v6H9z" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="ls-advantage-row ls-reveal">
+            <div class="ls-advantage-num">03</div>
+            <div>
+              <h3 class="h4 mb-2">Reliable Methodologies</h3>
+              <p>Structured testing practices focused on accuracy and consistency.</p>
+            </div>
+            <div class="ls-advantage-indicator" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              </svg>
+            </div>
+          </div>
+
+          <div class="ls-advantage-row ls-reveal">
+            <div class="ls-advantage-num">04</div>
+            <div>
+              <h3 class="h4 mb-2">Collaborative Research</h3>
+              <p>Working alongside industries, institutions and researchers to advance scientific understanding.</p>
+            </div>
+            <div class="ls-advantage-indicator" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="18" cy="5" r="3" />
+                <circle cx="6" cy="12" r="3" />
+                <circle cx="18" cy="19" r="3" />
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 5: Research & Innovation
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid ls-deco-host" id="research">
+      <svg class="ls-research-orbit" viewBox="0 0 260 260" fill="none" aria-hidden="true">
+        <circle cx="130" cy="130" r="110" stroke="currentColor" stroke-width="1.2" stroke-dasharray="5 5" />
+        <circle cx="130" cy="130" r="72" stroke="currentColor" stroke-width="1" opacity="0.7" />
+        <circle cx="130" cy="20" r="5" fill="currentColor" />
+        <circle cx="225" cy="185" r="4.5" fill="currentColor" />
+        <circle cx="35" cy="185" r="4.5" fill="currentColor" />
+      </svg>
+      <div class="container position-relative" style="z-index: 1;">
+        <div class="row justify-content-between align-items-end mb-5 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">BEYOND THE LABORATORY</span>
+            <h2 class="ls-section-title mb-2">Exploring Questions. Advancing Knowledge.</h2>
+            <p class="ls-section-desc mb-0">
+              Scientific progress begins with curiosity. Discover the investigations and research interests shaping our
+              work.
+            </p>
+          </div>
+          <div class="col-lg-auto mt-3 mt-lg-0">
+            <a href="blog.html" class="ls-btn ls-btn-outline-teal">
+              <span>Explore Research</span>
+              <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Large Featured Research Visual -->
+          <div class="col-lg-7 ls-reveal">
+            <article class="ls-research-featured h-100">
+              <img src="assets/images/research-featured.jpg"
+                alt="Advanced material characterization under precision optical stage">
+              <div class="ls-research-featured-overlay">
+                <span class="ls-category-tag">Materials Science</span>
+                <h3>Advanced Material Characterization</h3>
+                <p>Research into material properties, structural behavior and performance evaluation.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Two Supporting Research Highlights -->
+          <div class="col-lg-5 d-flex flex-column gap-4">
+            <article class="ls-research-item flex-fill d-flex flex-column justify-content-center ls-reveal">
+              <div>
+                <span class="ls-category-tag">Environmental Science</span>
+                <h3>Environmental Quality Assessment</h3>
+                <p>Investigations focused on environmental samples and analytical assessment.</p>
+              </div>
+            </article>
+
+            <article class="ls-research-item flex-fill d-flex flex-column justify-content-center ls-reveal">
+              <div>
+                <span class="ls-category-tag">Analytical Chemistry</span>
+                <h3>Analytical Chemistry Research</h3>
+                <p>Exploring chemical composition, testing methodologies and analytical techniques.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 6: Laboratory Equipment & Facilities
+         ================================================================ -->
+    <section class="ls-section ls-section-ice ls-deco-host" id="equipment">
+      <svg class="ls-sec-net ls-sec-net--equip" viewBox="0 0 500 320" fill="none" aria-hidden="true">
+        <rect x="40" y="30" width="160" height="160" rx="16" stroke="currentColor" stroke-width="1"
+          stroke-dasharray="4 4" />
+        <line x1="20" y1="110" x2="460" y2="110" stroke="currentColor" stroke-width="1" stroke-dasharray="6 6" />
+        <circle cx="200" cy="110" r="5" fill="currentColor" />
+        <circle cx="380" cy="110" r="4" fill="currentColor" />
+      </svg>
+      <div class="container position-relative" style="z-index: 1;">
+        <div class="row justify-content-between align-items-end mb-5 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">PRECISION INSTRUMENTATION</span>
+            <h2 class="ls-section-title mb-2">Technology Behind Every Analysis.</h2>
+            <p class="ls-section-desc mb-0">
+              Our laboratory environment integrates specialized instruments and testing facilities to support reliable
+              scientific investigations.
+            </p>
+          </div>
+          <div class="col-lg-auto mt-3 mt-lg-0">
+            <a href="equipments.html" class="ls-btn ls-btn-primary">
+              <span>Explore Our Equipment</span>
+              <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="ls-equip-grid">
+          <div class="ls-equip-card ls-equip-card--wide ls-reveal">
+            <img src="assets/images/equip-analytical.jpg" alt="Analytical Instruments in LabSphere facility">
+            <div class="ls-equip-caption">
+              <span>Instrumentation</span>
+              <h3>Analytical Instruments</h3>
+            </div>
+          </div>
+
+          <div class="ls-equip-card ls-equip-card--std ls-reveal">
+            <img src="assets/images/equip-microscopy.jpg" alt="Precision Microscopy Systems">
+            <div class="ls-equip-caption">
+              <span>Optical &amp; Imaging</span>
+              <h3>Microscopy Systems</h3>
+            </div>
+          </div>
+
+          <div class="ls-equip-card ls-equip-card--std ls-reveal">
+            <img src="assets/images/equip-material.jpg" alt="Material Testing Equipment">
+            <div class="ls-equip-caption">
+              <span>Structural Evaluation</span>
+              <h3>Material Testing Equipment</h3>
+            </div>
+          </div>
+
+          <div class="ls-equip-card ls-equip-card--wide ls-reveal">
+            <img src="assets/images/equip-prep.jpg" alt="Laboratory Sample Preparation Facilities">
+            <div class="ls-equip-caption">
+              <span>Controlled Environment</span>
+              <h3>Sample Preparation Facilities</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 7: Publications & Scientific Insights
+         ================================================================ -->
+    <section class="ls-section" id="publications">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-5 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">KNOWLEDGE &amp; DISCOVERY</span>
+            <h2 class="ls-section-title mb-2">Research Worth Exploring.</h2>
+            <p class="ls-section-desc mb-0">
+              Stay connected with scientific insights, laboratory developments and research-focused perspectives.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- Article 1 -->
+          <div class="col-lg-4 col-md-6 ls-reveal">
+            <article class="ls-blog-card">
+              <div class="ls-blog-thumb">
+                <img src="assets/images/blog-chemical.jpg" alt="Volumetric glassware for chemical analysis">
+              </div>
+              <div class="ls-blog-body">
+                <div><span class="ls-category-tag">Chemical Analysis</span></div>
+                <h3>Understanding the Importance of Chemical Analysis</h3>
+                <p>How structured chemical characterization informs material purity, formulation integrity, and research
+                  confidence.</p>
+                <a href="blog.html" class="ls-service-link">
+                  <span>Read Article</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 2 -->
+          <div class="col-lg-4 col-md-6 ls-reveal">
+            <article class="ls-blog-card">
+              <div class="ls-blog-thumb">
+                <img src="assets/images/blog-material.jpg" alt="Alloy and composite specimen under inspection">
+              </div>
+              <div class="ls-blog-body">
+                <div><span class="ls-category-tag">Material Science</span></div>
+                <h3>Material Testing in Modern Industrial Research</h3>
+                <p>Examining mechanical behavior, structural resilience, and performance thresholds across engineered
+                  materials.</p>
+                <a href="blog.html" class="ls-service-link">
+                  <span>Read Article</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Article 3 -->
+          <div class="col-lg-4 col-md-12 ls-reveal">
+            <article class="ls-blog-card">
+              <div class="ls-blog-thumb">
+                <img src="assets/images/blog-environmental.jpg" alt="Environmental water sample assessment">
+              </div>
+              <div class="ls-blog-body">
+                <div><span class="ls-category-tag">Environmental Science</span></div>
+                <h3>Environmental Sample Analysis: An Overview</h3>
+                <p>Key principles behind systematic water and soil sample evaluation for reliable environmental
+                  monitoring.</p>
+                <a href="blog.html" class="ls-service-link">
+                  <span>Read Article</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 8: Testing Request CTA
+         ================================================================ -->
+    <section class="ls-section pt-0" id="testing-cta">
+      <div class="container">
+        <div class="ls-cta-band ls-reveal">
+          <svg class="ls-cta-net" viewBox="0 0 600 280" fill="none" aria-hidden="true">
+            <path d="M20 220 L150 90 L310 170 L460 60 L580 140" stroke="currentColor" stroke-width="1.2"
+              stroke-dasharray="5 5" />
+            <circle cx="150" cy="90" r="4" fill="currentColor" />
+            <circle cx="310" cy="170" r="4.5" fill="currentColor" />
+            <circle cx="460" cy="60" r="4" fill="currentColor" />
+          </svg>
+          <div class="row align-items-center g-4 position-relative" style="z-index: 1;">
+            <div class="col-lg-8">
+              <span class="ls-eyebrow ls-eyebrow-light">LABORATORY INTAKE</span>
+              <h2>Have a Sample Ready for Testing?</h2>
+              <p>
+                Tell us about your sample and testing requirements. Our team can review your enquiry and help identify
+                the appropriate laboratory service.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <button type="button" class="ls-btn ls-btn-primary" data-ls-open-testing>
+                  <span>Submit Testing Request</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </button>
+                <a href="contact.html" class="ls-btn ls-btn-outline-light">
+                  <span>Contact Our Team</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="ls-cta-illustration">
+                <div class="ls-tube-stage">
+                  <span class="ls-tube-orbit" aria-hidden="true"></span>
+                  <span class="ls-tube-halo" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--1" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--2" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--3" aria-hidden="true"></span>
+                  <div class="ls-tube-medallion">
+                    <img src="assets/images/test-tube.png" alt="Laboratory sample test tube" class="ls-tube-img">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer Mount -->
+  <div id="ls-footer-mount"></div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="ls-back-to-top" id="lsBackToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Reusable Components & Main Controller -->
+  <script src="js/testing-request.js"></script>
+  <script src="components/navbar.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

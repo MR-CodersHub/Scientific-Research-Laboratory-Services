@@ -1,0 +1,182 @@
+/* ==========================================================================
+   LabSphere - Responsive Breakpoints (360px -> 1920px+)
+   ========================================================================== */
+
+@media (max-width: 1199.98px) {
+  .ls-nav-link {
+    padding: 0.45rem 0.62rem;
+    font-size: 0.84rem;
+  }
+
+  .ls-nav-cta {
+    padding: 0.56rem 1rem;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  :root {
+    --hero-min-height: auto;
+    --hero-pad-top: 6.75rem;
+    --hero-pad-bottom: 4rem;
+  }
+
+  .ls-desktop-nav,
+  .ls-desktop-cta {
+    display: none !important;
+  }
+
+  .ls-mobile-toggle {
+    display: inline-flex;
+  }
+
+  .ls-hero {
+    min-height: auto;
+    padding-top: 6.75rem;
+    padding-bottom: 4rem;
+  }
+
+  .ls-hero-visual-wrap {
+    margin-top: 2rem;
+    padding: 0.5rem;
+  }
+
+  .ls-data-panel {
+    position: relative;
+    bottom: 0;
+    inset-inline-start: 0;
+    width: 100%;
+    margin-top: -2rem;
+  }
+
+  .ls-service-card--featured,
+  .ls-service-card--tall,
+  .ls-service-card--split,
+  .ls-service-card--accent {
+    grid-column: span 12;
+  }
+
+  .ls-service-card--split {
+    flex-direction: column;
+  }
+
+  .ls-service-card--split .ls-service-media {
+    width: 100%;
+    height: 210px;
+  }
+
+  .ls-equip-card--wide,
+  .ls-equip-card--std {
+    grid-column: span 6;
+  }
+
+  .ls-advantage-row {
+    grid-template-columns: 64px 1fr;
+    padding: 1.35rem 1.4rem;
+  }
+
+  .ls-advantage-indicator {
+    display: none;
+  }
+}
+
+@media (max-width: 767.98px) {
+  :root {
+    --section-pad: 3.75rem;
+  }
+
+  .ls-about-circle-badge {
+    width: 122px;
+    height: 122px;
+    padding: 0.75rem;
+    border-width: 4px;
+  }
+
+  .ls-about-circle-badge .ls-about-badge-text {
+    font-size: 0.7rem;
+  }
+
+  .ls-hex-dec--navy-top {
+    width: 44px;
+    height: 50px;
+  }
+
+  .ls-hex-dec--teal-top {
+    width: 40px;
+    height: 46px;
+  }
+
+  .ls-hex-dec--navy-bottom {
+    width: 42px;
+    height: 48px;
+  }
+
+  .ls-equip-card--wide,
+  .ls-equip-card--std {
+    grid-column: span 12;
+    min-height: 240px;
+  }
+
+  .ls-research-featured {
+    min-height: 360px;
+  }
+
+  .ls-cta-illustration {
+    min-height: 160px;
+    margin-top: 1.5rem;
+  }
+
+  .ls-tube-stage {
+    width: 196px;
+    height: 196px;
+  }
+
+  .ls-tube-medallion {
+    width: 152px;
+    height: 152px;
+    padding: 0.9rem;
+  }
+}
+
+@media (max-width: 479.98px) {
+  .ls-hero-title {
+    font-size: 2rem;
+  }
+
+  .ls-hero-actions {
+    flex-direction: column;
+  }
+
+  .ls-hero-actions .ls-btn {
+    width: 100%;
+  }
+
+  .ls-data-metrics {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .ls-advantage-row {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+
+  .ls-nav-controls {
+    gap: 0.4rem;
+  }
+
+  .ls-icon-btn {
+    height: 36px;
+    min-width: 36px;
+    padding: 0 0.5rem;
+  }
+
+  .ls-brand {
+    font-size: 1.15rem;
+  }
+
+  .ls-brand-logo {
+    width: 32px;
+    height: 32px;
+  }
+}

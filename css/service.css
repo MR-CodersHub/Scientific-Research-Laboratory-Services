@@ -1,0 +1,330 @@
+/* ==========================================================================
+   LabSphere - Service Listing Page Styles
+   ========================================================================== */
+
+/* Section 1: Service Hero (Centered Content + Dual Side Scientific Panels) */
+.lss-hero {
+  position: relative;
+  min-height: var(--hero-min-height);
+  display: flex;
+  align-items: center;
+  padding-top: var(--hero-pad-top);
+  padding-bottom: var(--hero-pad-bottom);
+  background: linear-gradient(145deg, #061421 0%, #0B253B 50%, #102D46 100%);
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.lss-hero-glow {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 42%, rgba(8, 127, 140, 0.28) 0%, transparent 55%),
+    radial-gradient(circle at 14% 72%, rgba(69, 184, 176, 0.16) 0%, transparent 42%),
+    radial-gradient(circle at 86% 28%, rgba(69, 184, 176, 0.18) 0%, transparent 42%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.lss-hero-title {
+  font-size: clamp(2.15rem, 3.6vw, 3.35rem);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.12;
+  margin-bottom: 1.25rem;
+}
+
+.lss-side-stage {
+  position: relative;
+  padding-bottom: 2.25rem;
+}
+
+.lss-side-frame {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid rgba(69, 184, 176, 0.42);
+  box-shadow: 0 24px 52px rgba(0, 0, 0, 0.48), 0 0 28px rgba(69, 184, 176, 0.16);
+  aspect-ratio: 3 / 3.8;
+  background: var(--ls-navy);
+}
+
+.lss-side-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: transform 0.7s ease;
+}
+
+.lss-side-stage:hover .lss-side-frame img {
+  transform: scale(1.05);
+}
+
+.lss-glass-panel {
+  position: absolute;
+  bottom: 0;
+  width: 88%;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  background: rgba(8, 27, 43, 0.82);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(69, 184, 176, 0.38);
+  box-shadow: 0 16px 34px rgba(0, 0, 0, 0.42);
+  color: #FFFFFF;
+  z-index: 3;
+  animation: lsFloat 6s ease-in-out infinite;
+}
+
+.lss-glass-panel--left {
+  inset-inline-end: -6%;
+}
+
+.lss-glass-panel--right {
+  inset-inline-start: -6%;
+  animation-delay: -2.8s;
+}
+
+.lss-glass-head {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-heading);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ls-aqua);
+  margin-bottom: 0.35rem;
+}
+
+/* Section 2: Service Introduction */
+.lss-intro-img {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  aspect-ratio: 4 / 3.4;
+}
+
+.lss-intro-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Section 3: Four Laboratory Service Cards */
+.lss-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition-smooth);
+  cursor: pointer;
+}
+
+.lss-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--ls-teal);
+  box-shadow: var(--shadow-card);
+}
+
+[data-theme="dark"] .lss-card:hover {
+  border-color: var(--ls-aqua);
+}
+
+.lss-card-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+}
+
+.lss-card-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lss-card:hover .lss-card-media img {
+  transform: scale(1.08);
+}
+
+.lss-card-num {
+  position: absolute;
+  top: 14px;
+  inset-inline-start: 14px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(8, 27, 43, 0.84);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(69, 184, 176, 0.55);
+  color: var(--ls-aqua);
+  font-family: var(--font-heading);
+  font-size: 0.84rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.lss-card-body {
+  padding: 1.65rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.lss-card-body p {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  flex: 1;
+  margin-bottom: 1.35rem;
+}
+
+/* Section 4: Interactive Service Selector */
+.lss-selector-section {
+  background: linear-gradient(160deg, #081B2B 0%, #102D46 65%, #0B253A 100%);
+  color: #FFFFFF;
+}
+
+.lss-selector-section h2,
+.lss-selector-section h3 {
+  color: #FFFFFF;
+}
+
+.lss-selector-btn {
+  width: 100%;
+  text-align: start;
+  padding: 1.15rem 1.35rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(69, 184, 176, 0.22);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.lss-selector-btn:hover,
+.lss-selector-btn.is-active {
+  background: rgba(69, 184, 176, 0.16);
+  border-color: var(--ls-aqua);
+  transform: translateX(6px);
+}
+
+[dir="rtl"] .lss-selector-btn:hover,
+[dir="rtl"] .lss-selector-btn.is-active {
+  transform: translateX(-6px);
+}
+
+.lss-selector-preview {
+  padding: 2rem;
+  border-radius: var(--radius-xl);
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(69, 184, 176, 0.35);
+  backdrop-filter: blur(12px);
+}
+
+.lss-selector-img {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 1.35rem;
+}
+
+.lss-selector-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Section 5: How to Request a Laboratory Test */
+.lss-step-card {
+  padding: 1.6rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  height: 100%;
+  transition: var(--transition-smooth);
+}
+
+.lss-step-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--ls-teal);
+}
+
+.lss-step-num {
+  display: inline-grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--ls-navy), var(--ls-teal));
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+/* Section 6: LabSphere Custom Accordion */
+.lss-accordion .accordion-item {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md) !important;
+  margin-bottom: 0.85rem;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.lss-accordion .accordion-button {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1rem;
+  padding: 1.15rem 1.35rem;
+  box-shadow: none;
+}
+
+.lss-accordion .accordion-button:not(.collapsed) {
+  background-color: var(--bg-surface-alt);
+  color: var(--ls-teal);
+}
+
+[data-theme="dark"] .lss-accordion .accordion-button:not(.collapsed) {
+  color: var(--ls-aqua);
+}
+
+[data-theme="dark"] .lss-accordion .accordion-button::after {
+  filter: invert(1) brightness(180%);
+}
+
+.lss-accordion .accordion-body {
+  color: var(--text-secondary);
+  padding: 0 1.35rem 1.25rem;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 991.98px) {
+  .lss-side-frame {
+    aspect-ratio: 16 / 11;
+  }
+
+  .lss-glass-panel--left,
+  .lss-glass-panel--right {
+    inset-inline-start: 6%;
+    inset-inline-end: auto;
+    width: 88%;
+  }
+}

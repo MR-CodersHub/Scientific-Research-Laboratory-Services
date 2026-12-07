@@ -1,0 +1,284 @@
+/* ==========================================================================
+   LabSphere - Blog Listing Page Styles
+   ========================================================================== */
+
+/* Section 1: Blog Hero */
+.lsb-hero {
+  position: relative;
+  min-height: var(--hero-min-height);
+  display: flex;
+  align-items: center;
+  padding-top: var(--hero-pad-top);
+  padding-bottom: var(--hero-pad-bottom);
+  background: linear-gradient(135deg, #061421 0%, #102D46 56%, #087F8C 100%);
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.lsb-hero-title {
+  font-size: clamp(2.25rem, 4.2vw, 3.85rem);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.1;
+  margin-bottom: 1.25rem;
+}
+
+.lsb-hero-frame {
+  position: relative;
+  border-radius: 70px 26px 70px 26px;
+  overflow: hidden;
+  border: 1px solid rgba(69, 184, 176, 0.4);
+  box-shadow: 0 26px 58px rgba(0, 0, 0, 0.45);
+  aspect-ratio: 16 / 10.5;
+}
+
+[dir="rtl"] .lsb-hero-frame {
+  border-radius: 26px 70px 26px 70px;
+}
+
+.lsb-hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Section 2: Featured Article */
+.lsb-featured-card {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.lsb-featured-media {
+  height: 100%;
+  min-height: 340px;
+  overflow: hidden;
+}
+
+.lsb-featured-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.lsb-featured-card:hover .lsb-featured-media img {
+  transform: scale(1.05);
+}
+
+.lsb-featured-body {
+  padding: clamp(1.75rem, 3.5vw, 3rem);
+}
+
+/* Section 3: Category Filter & Search Bar */
+.lsb-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 2.5rem;
+}
+
+.lsb-cat-scroll {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  overflow-x: auto;
+  padding-bottom: 0.35rem;
+  max-width: 100%;
+  scrollbar-width: thin;
+}
+
+.lsb-cat-btn {
+  flex-shrink: 0;
+  padding: 0.58rem 1.15rem;
+  border-radius: 50px;
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-surface);
+  color: var(--text-body);
+  font-family: var(--font-heading);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.lsb-cat-btn:hover,
+.lsb-cat-btn.is-active {
+  background: linear-gradient(135deg, var(--ls-teal), var(--ls-aqua));
+  border-color: transparent;
+  color: #FFFFFF;
+  box-shadow: var(--shadow-glow);
+}
+
+.lsb-search-wrap {
+  position: relative;
+  min-width: min(100%, 300px);
+}
+
+.lsb-search-wrap svg {
+  position: absolute;
+  top: 50%;
+  inset-inline-start: 1rem;
+  transform: translateY(-50%);
+  color: var(--text-secondary);
+  pointer-events: none;
+}
+
+.lsb-search-input {
+  width: 100%;
+  padding: 0.68rem 1rem 0.68rem 2.75rem;
+  border-radius: 50px;
+  background: var(--bg-surface);
+  border: 1px solid var(--input-border);
+  color: var(--text-primary);
+  font-size: 0.92rem;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+[dir="rtl"] .lsb-search-input {
+  padding: 0.68rem 2.75rem 0.68rem 1rem;
+}
+
+.lsb-search-input:focus {
+  border-color: var(--ls-teal);
+  box-shadow: 0 0 0 3px rgba(8, 127, 140, 0.16);
+}
+
+/* Section 4: Article Cards */
+.lsb-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.lsb-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--ls-teal);
+  box-shadow: var(--shadow-card);
+}
+
+[data-theme="dark"] .lsb-card:hover {
+  border-color: var(--ls-aqua);
+}
+
+.lsb-card-thumb {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  position: relative;
+}
+
+.lsb-card-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.lsb-card:hover .lsb-card-thumb img {
+  transform: scale(1.07);
+}
+
+.lsb-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.lsb-read-time {
+  font-family: var(--font-heading);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.lsb-card-body {
+  padding: 1.55rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.lsb-card-body p {
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  flex: 1;
+  margin-bottom: 1.25rem;
+}
+
+/* Section 5: Editorial Spotlight */
+.lsb-spotlight-card {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  min-height: 310px;
+  display: flex;
+  align-items: flex-end;
+  box-shadow: var(--shadow-card);
+  cursor: pointer;
+}
+
+.lsb-spotlight-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.lsb-spotlight-card:hover img {
+  transform: scale(1.07);
+}
+
+.lsb-spotlight-overlay {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 2rem;
+  background: linear-gradient(180deg, rgba(8, 27, 43, 0.08) 0%, rgba(8, 27, 43, 0.92) 72%);
+  color: #FFFFFF;
+}
+
+.lsb-spotlight-overlay h3 {
+  color: #FFFFFF;
+  margin-bottom: 0.45rem;
+}
+
+.lsb-spotlight-overlay p {
+  color: #C9DAE6;
+  margin-bottom: 0;
+  font-size: 0.93rem;
+}
+
+/* Section 6: Blog Newsletter */
+.lsb-newsletter-band {
+  border-radius: var(--radius-xl);
+  padding: clamp(2.25rem, 4.5vw, 3.75rem);
+  background: linear-gradient(135deg, #081B2B 0%, #102D46 58%, #087F8C 100%);
+  color: #FFFFFF;
+  box-shadow: var(--shadow-card);
+}
+
+.lsb-newsletter-band h2 {
+  color: #FFFFFF;
+}
+
+.lsb-newsletter-band p {
+  color: #CFE2EE;
+}
+
+

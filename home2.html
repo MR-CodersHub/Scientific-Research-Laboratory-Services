@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LabSphere Home 2 — Turning Scientific Questions Into Meaningful Discoveries. Analytical investigations, testing methods, and collaborative research.">
+  <title>LabSphere | Science in Motion — Home 2</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Sora & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Shared LabSphere Stylesheets + Home 2 Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/home2.css">
+
+  <!-- Apply saved theme & direction before paint -->
+  <script src="js/theme.js"></script>
+  <script src="js/direction.js"></script>
+</head>
+<body>
+  <!-- Page Loader -->
+  <div class="ls-page-loader" id="lsPageLoader" aria-hidden="true">
+    <div class="ls-loader-orbit"></div>
+  </div>
+
+  <!-- Reusable Navbar Mount (Home 2 Active) -->
+  <div id="ls-navbar-mount" data-active-page="home2"></div>
+
+  <main>
+    <!-- ================================================================
+         Section 1: Hero – Science in Motion
+         ================================================================ -->
+    <section class="ls2-hero" id="hero">
+      <div class="ls2-hero-mesh" aria-hidden="true"></div>
+      <canvas class="ls-hero-particles" id="lsHeroParticles" aria-hidden="true"></canvas>
+
+      <div class="container position-relative" style="z-index: 3;">
+        <div class="row align-items-center g-5">
+          <!-- Left Editorial Content -->
+          <div class="col-lg-6">
+            <div class="ls-hero-pill">
+              <span class="ls-pulse-dot" aria-hidden="true"></span>
+              <span>DISCOVER &bull; ANALYZE &bull; INNOVATE</span>
+            </div>
+
+            <h1 class="ls2-hero-title">
+              Turning Scientific Questions Into <span class="ls-gradient-text">Meaningful Discoveries.</span>
+            </h1>
+
+            <p class="ls-hero-desc">
+              From analytical investigations to advanced testing capabilities, LabSphere supports researchers and industries in exploring complex scientific challenges with clarity and precision.
+            </p>
+
+            <div class="ls-hero-actions">
+              <a href="#capabilities" class="ls-btn ls-btn-primary">
+                <span>Explore Our Capabilities</span>
+                <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+              <button type="button" class="ls-btn ls-btn-outline-light" data-ls-open-testing>
+                <span>Request Laboratory Testing</span>
+              </button>
+            </div>
+
+            <div class="ls2-hero-indicator">
+              <span>Research</span>
+              <span class="ls-sep">|</span>
+              <span>Analysis</span>
+              <span class="ls-sep">|</span>
+              <span>Testing</span>
+            </div>
+          </div>
+
+          <!-- Right Layered Geometric Laboratory Showcase -->
+          <div class="col-lg-6">
+            <div class="ls2-hero-stage">
+              <div class="ls2-hero-geo-back" aria-hidden="true"></div>
+
+              <div class="ls2-hero-float-top">
+                <span class="ls-pulse-dot" aria-hidden="true"></span>
+                <span>Analytical Investigation</span>
+              </div>
+
+              <div class="ls2-hero-main-card">
+                <img src="assets/images/about-scientist.jpg" alt="Scientist working with advanced analytical laboratory equipment">
+                <div class="ls-scan-line" aria-hidden="true"></div>
+              </div>
+
+              <div class="ls2-hero-float-card">
+                <div class="ls-data-panel-header mb-2">
+                  <span>Laboratory Focus</span>
+                  <span style="font-size:0.68rem;">Active</span>
+                </div>
+                <div class="small" style="color:#D2E4EF;">
+                  Structured investigation across Chemical Analysis, Material Testing, Environmental Testing, and Sample Analysis.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 2: Our Scientific Approach
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid" id="method">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-4 ls-reveal">
+          <div class="col-lg-6">
+            <span class="ls-eyebrow">HOW WE WORK</span>
+            <h2 class="ls-section-title mb-2">Every Discovery Begins With a Method.</h2>
+          </div>
+          <div class="col-lg-6">
+            <p class="ls-section-desc mb-0">
+              Meaningful laboratory outcomes depend on thoughtful planning, appropriate testing methods and careful interpretation. Our approach connects each stage of investigation through a structured scientific process.
+            </p>
+          </div>
+        </div>
+
+        <div class="ls2-orbital-flow" id="ls2OrbitalFlow">
+          <!-- Curved Animated SVG Connecting Paths (Desktop) -->
+          <svg class="ls2-orbital-svg" viewBox="0 0 1000 460" fill="none" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="ls2FlowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#087F8C"/>
+                <stop offset="100%" stop-color="#45B8B0"/>
+              </linearGradient>
+            </defs>
+            <!-- Path 1: Understand (Top-Left) -> Center -->
+            <path class="ls2-flow-track" d="M 310 112 C 390 112, 410 175, 445 190"/>
+            <path class="ls2-flow-active is-active" data-flow-path="1" d="M 310 112 C 390 112, 410 175, 445 190"/>
+
+            <!-- Path 2: Prepare (Top-Right) -> Center -->
+            <path class="ls2-flow-track" d="M 690 112 C 610 112, 590 175, 555 190"/>
+            <path class="ls2-flow-active" data-flow-path="2" d="M 690 112 C 610 112, 590 175, 555 190"/>
+
+            <!-- Path 3: Investigate (Bottom-Right) -> Center -->
+            <path class="ls2-flow-track" d="M 690 348 C 610 348, 590 285, 555 270"/>
+            <path class="ls2-flow-active" data-flow-path="3" d="M 690 348 C 610 348, 590 285, 555 270"/>
+
+            <!-- Path 4: Interpret (Bottom-Left) -> Center -->
+            <path class="ls2-flow-track" d="M 310 348 C 390 348, 410 285, 445 270"/>
+            <path class="ls2-flow-active" data-flow-path="4" d="M 310 348 C 390 348, 410 285, 445 270"/>
+          </svg>
+
+          <!-- Left Column: Stage 01 & Stage 04 -->
+          <div class="ls2-orbital-col ls2-orbital-col--left">
+            <article class="ls2-orbital-card is-active ls-reveal" data-method-stage="1" data-stage-title="Understand" tabindex="0">
+              <div class="ls2-orbital-card-head">
+                <span class="ls2-method-node">01</span>
+                <span class="ls2-stage-pill">Stage 01</span>
+              </div>
+              <h3>Understand</h3>
+              <p>Identify the research question, sample requirements and testing objectives.</p>
+            </article>
+
+            <article class="ls2-orbital-card ls-reveal" data-method-stage="4" data-stage-title="Interpret" tabindex="0">
+              <div class="ls2-orbital-card-head">
+                <span class="ls2-method-node">04</span>
+                <span class="ls2-stage-pill">Stage 04</span>
+              </div>
+              <h3>Interpret</h3>
+              <p>Organize observations and communicate findings through clear reporting.</p>
+            </article>
+          </div>
+
+          <!-- Central Scientific Investigation Core -->
+          <div class="ls2-orbital-core ls-reveal">
+            <span class="ls2-core-ring ls2-core-ring--outer" aria-hidden="true"></span>
+            <span class="ls2-core-ring ls2-core-ring--inner" aria-hidden="true"></span>
+            <span class="ls2-core-particle ls2-core-particle--1" aria-hidden="true"></span>
+            <span class="ls2-core-particle ls2-core-particle--2" aria-hidden="true"></span>
+            <span class="ls2-core-particle ls2-core-particle--3" aria-hidden="true"></span>
+
+            <!-- Perimeter Connection Nodes -->
+            <span class="ls2-conn-node ls2-conn-node--1 is-active" data-conn-node="1" aria-hidden="true"></span>
+            <span class="ls2-conn-node ls2-conn-node--2" data-conn-node="2" aria-hidden="true"></span>
+            <span class="ls2-conn-node ls2-conn-node--3" data-conn-node="3" aria-hidden="true"></span>
+            <span class="ls2-conn-node ls2-conn-node--4" data-conn-node="4" aria-hidden="true"></span>
+
+            <div class="ls2-core-chamber">
+              <svg class="ls2-core-flask" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+                <circle cx="32" cy="32" r="26" stroke="#45B8B0" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.55"/>
+                <path d="M26 16H38M28 16V25L20.5 39.5C19.5 41.4 20.9 43.5 23 43.5H41C43.1 43.5 44.5 41.4 43.5 39.5L36 25V16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M22.5 36.5H41.5" stroke="#45B8B0" stroke-width="2" stroke-linecap="round"/>
+                <circle cx="32" cy="31" r="2" fill="#45B8B0"/>
+              </svg>
+              <span class="ls2-core-step-num" id="ls2CoreStepNum">01</span>
+              <span class="ls2-core-step-label" id="ls2CoreStepLabel">Understand</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Stage 02 & Stage 03 -->
+          <div class="ls2-orbital-col ls2-orbital-col--right">
+            <article class="ls2-orbital-card ls-reveal" data-method-stage="2" data-stage-title="Prepare" tabindex="0">
+              <div class="ls2-orbital-card-head">
+                <span class="ls2-method-node">02</span>
+                <span class="ls2-stage-pill">Stage 02</span>
+              </div>
+              <h3>Prepare</h3>
+              <p>Organize samples and determine suitable analytical procedures.</p>
+            </article>
+
+            <article class="ls2-orbital-card ls-reveal" data-method-stage="3" data-stage-title="Investigate" tabindex="0">
+              <div class="ls2-orbital-card-head">
+                <span class="ls2-method-node">03</span>
+                <span class="ls2-stage-pill">Stage 03</span>
+              </div>
+              <h3>Investigate</h3>
+              <p>Carry out testing and examination through relevant laboratory methods.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 3: Where Laboratory Science Makes an Impact
+         ================================================================ -->
+    <section class="ls-section ls-section-ice" id="impact">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-5 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">APPLICATION AREAS</span>
+            <h2 class="ls-section-title mb-2">Scientific Testing Across Diverse Fields.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="ls-section-desc mb-0">
+              Laboratory investigations contribute to understanding materials, evaluating samples and supporting research across different scientific and industrial environments.
+            </p>
+          </div>
+        </div>
+
+        <div class="ls2-impact-grid">
+          <article class="ls2-impact-card ls2-impact-card--wide ls-reveal">
+            <img src="assets/images/service-material.jpg" alt="Industrial research and material evaluation">
+            <span class="ls2-corner-accent" aria-hidden="true"></span>
+            <div class="ls2-impact-overlay">
+              <span class="ls2-impact-num">01 / APPLICATION</span>
+              <h3>Industrial Research</h3>
+              <p>Supporting material evaluation, product investigations and technical research.</p>
+            </div>
+          </article>
+
+          <article class="ls2-impact-card ls2-impact-card--narrow ls-reveal">
+            <img src="assets/images/service-environmental.jpg" alt="Environmental studies of water and soil samples">
+            <span class="ls2-corner-accent" aria-hidden="true"></span>
+            <div class="ls2-impact-overlay">
+              <span class="ls2-impact-num">02 / APPLICATION</span>
+              <h3>Environmental Studies</h3>
+              <p>Contributing to water, soil and environmental sample assessment.</p>
+            </div>
+          </article>
+
+          <article class="ls2-impact-card ls2-impact-card--narrow ls-reveal">
+            <img src="assets/images/research-featured.jpg" alt="Academic scientific exploration and microscopy">
+            <span class="ls2-corner-accent" aria-hidden="true"></span>
+            <div class="ls2-impact-overlay">
+              <span class="ls2-impact-num">03 / APPLICATION</span>
+              <h3>Academic Research</h3>
+              <p>Providing analytical support for scientific exploration and institutional research.</p>
+            </div>
+          </article>
+
+          <article class="ls2-impact-card ls2-impact-card--wide ls-reveal">
+            <img src="assets/images/service-sample.jpg" alt="Systematic quality evaluation of laboratory samples">
+            <span class="ls2-corner-accent" aria-hidden="true"></span>
+            <div class="ls2-impact-overlay">
+              <span class="ls2-impact-num">04 / APPLICATION</span>
+              <h3>Quality Evaluation</h3>
+              <p>Supporting sample examination and systematic assessment of relevant properties.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 4: Advanced Analytical Capabilities (Interactive Hotspots)
+         ================================================================ -->
+    <section class="ls-section ls2-cap-section" id="capabilities" data-ls-deco="orbit">
+      <div class="container">
+        <div class="row mb-5 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow ls-eyebrow-light">INSIDE THE LABORATORY</span>
+            <h2 class="ls-section-title mb-3">Looking Beyond What Meets the Eye.</h2>
+            <p class="ls-section-desc mb-0" style="color:#C2D5E3;">
+              Scientific analysis involves examining samples, identifying relevant properties and understanding the characteristics that shape research outcomes.
+            </p>
+          </div>
+        </div>
+
+        <div class="row align-items-center g-5">
+          <!-- Interactive Equipment Stage -->
+          <div class="col-lg-7 ls-reveal">
+            <div class="ls2-hotspot-stage">
+              <img src="assets/images/equip-analytical.jpg" alt="Analytical laboratory instrumentation inside LabSphere">
+              <div class="ls-scan-line" aria-hidden="true"></div>
+
+              <button type="button" class="ls2-hotspot-dot ls2-hotspot-dot--1 is-active" data-ls2-hotspot="1" aria-label="Chemical Characterization">01</button>
+              <button type="button" class="ls2-hotspot-dot ls2-hotspot-dot--2" data-ls2-hotspot="2" aria-label="Structural Examination">02</button>
+              <button type="button" class="ls2-hotspot-dot ls2-hotspot-dot--3" data-ls2-hotspot="3" aria-label="Environmental Assessment">03</button>
+            </div>
+          </div>
+
+          <!-- Interactive Capability Panels -->
+          <div class="col-lg-5 d-flex flex-column gap-3 ls-reveal">
+            <div class="ls2-cap-card is-active" data-ls2-cap-card="1">
+              <span class="ls-category-tag mb-2">01 &bull; Analytical</span>
+              <h3 class="h5 mb-2">Chemical Characterization</h3>
+              <p>Exploring composition and chemical properties through analytical investigation.</p>
+            </div>
+
+            <div class="ls2-cap-card" data-ls2-cap-card="2">
+              <span class="ls-category-tag mb-2">02 &bull; Physical</span>
+              <h3 class="h5 mb-2">Structural Examination</h3>
+              <p>Studying material structure and physical characteristics.</p>
+            </div>
+
+            <div class="ls2-cap-card" data-ls2-cap-card="3">
+              <span class="ls-category-tag mb-2">03 &bull; Environmental</span>
+              <h3 class="h5 mb-2">Environmental Assessment</h3>
+              <p>Examining environmental samples to support scientific evaluation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 5: Research Collaboration
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid" id="collaboration" data-ls-deco="nodes">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-5 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">WORKING TOGETHER</span>
+            <h2 class="ls-section-title mb-2">Better Research Begins With Collaboration.</h2>
+            <p class="ls-section-desc mb-0">
+              Scientific progress is strengthened through the exchange of knowledge, shared investigations and collaboration between researchers, institutions and industry professionals.
+            </p>
+          </div>
+          <div class="col-lg-auto mt-3 mt-lg-0">
+            <a href="contact.html" class="ls-btn ls-btn-primary">
+              <span>Contact for Collaboration</span>
+              <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6 ls-reveal">
+            <article class="ls2-collab-card">
+              <div class="ls2-collab-img">
+                <img src="assets/images/hero-lab.jpg" alt="Academic institutions research collaboration">
+                <span class="ls2-collab-num">01</span>
+              </div>
+              <div class="ls2-collab-body">
+                <h3>Academic Institutions</h3>
+                <p>Supporting research-oriented interactions and scientific investigations.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6 ls-reveal">
+            <article class="ls2-collab-card">
+              <div class="ls2-collab-img">
+                <img src="assets/images/equip-material.jpg" alt="Industrial partners material testing collaboration">
+                <span class="ls2-collab-num">02</span>
+              </div>
+              <div class="ls2-collab-body">
+                <h3>Industrial Partners</h3>
+                <p>Exploring analytical and testing requirements for industrial applications.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-12 ls-reveal">
+            <article class="ls2-collab-card">
+              <div class="ls2-collab-img">
+                <img src="assets/images/equip-prep.jpg" alt="Independent researchers laboratory sample preparation">
+                <span class="ls2-collab-num">03</span>
+              </div>
+              <div class="ls2-collab-body">
+                <h3>Independent Researchers</h3>
+                <p>Encouraging scientific exploration through laboratory testing and research collaboration.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 6: From Sample to Scientific Report (5-Step Workflow)
+         ================================================================ -->
+    <section class="ls-section ls-section-ice" id="workflow">
+      <div class="container">
+        <div class="row justify-content-center text-center mb-4 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow">A CLEARER TESTING JOURNEY</span>
+            <h2 class="ls-section-title mb-3">Your Sample. Our Scientific Process.</h2>
+            <p class="ls-section-desc mx-auto mb-0">
+              Submitting a sample is the beginning of a structured laboratory journey. Understand how a testing enquiry progresses through the laboratory workflow.
+            </p>
+          </div>
+        </div>
+
+        <div class="ls2-workflow-wrap ls-reveal">
+          <div class="ls2-workflow-line" aria-hidden="true">
+            <div class="ls2-workflow-progress" id="ls2WorkflowProgress"></div>
+          </div>
+
+          <div class="ls2-workflow-step is-active" data-ls2-step="1">
+            <div class="ls2-workflow-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/>
+              </svg>
+            </div>
+            <div class="ls2-workflow-num">STEP 01</div>
+            <h3>Request Submission</h3>
+            <p>Share your sample information and testing requirements.</p>
+          </div>
+
+          <div class="ls2-workflow-step" data-ls2-step="2">
+            <div class="ls2-workflow-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+            </div>
+            <div class="ls2-workflow-num">STEP 02</div>
+            <h3>Initial Review</h3>
+            <p>Review the enquiry and understand the requested analysis.</p>
+          </div>
+
+          <div class="ls2-workflow-step" data-ls2-step="3">
+            <div class="ls2-workflow-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+              </svg>
+            </div>
+            <div class="ls2-workflow-num">STEP 03</div>
+            <h3>Sample Coordination</h3>
+            <p>Coordinate sample-related requirements and relevant details.</p>
+          </div>
+
+          <div class="ls2-workflow-step" data-ls2-step="4">
+            <div class="ls2-workflow-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10 2v7.31L4.6 18.6A2 2 0 0 0 6.3 21.5h11.4a2 2 0 0 0 1.7-2.9L14 9.31V2"/>
+              </svg>
+            </div>
+            <div class="ls2-workflow-num">STEP 04</div>
+            <h3>Laboratory Evaluation</h3>
+            <p>Conduct the applicable testing and analytical procedures.</p>
+          </div>
+
+          <div class="ls2-workflow-step" data-ls2-step="5">
+            <div class="ls2-workflow-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+              </svg>
+            </div>
+            <div class="ls2-workflow-num">STEP 05</div>
+            <h3>Result Communication</h3>
+            <p>Prepare and communicate the available testing findings.</p>
+          </div>
+        </div>
+
+        <div class="text-center mt-5 ls-reveal">
+          <button type="button" class="ls-btn ls-btn-primary" data-ls-open-testing>
+            <span>Submit a Testing Request</span>
+            <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 7: Scientific Knowledge & Insights
+         ================================================================ -->
+    <section class="ls-section" id="insights" data-ls-deco="hex">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-5 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">EXPLORE THE SCIENCE</span>
+            <h2 class="ls-section-title mb-2">Curiosity Leads to New Perspectives.</h2>
+            <p class="ls-section-desc mb-0">
+              Explore scientific topics, laboratory practices and analytical concepts that contribute to a deeper understanding of research and testing.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Featured Editorial Topic -->
+          <div class="col-lg-6 ls-reveal">
+            <article class="ls2-editorial-featured h-100">
+              <img src="assets/images/blog-chemical.jpg" alt="Analytical methods in scientific investigation">
+              <div class="ls2-editorial-overlay">
+                <span class="ls-category-tag">Chemical Analysis</span>
+                <h3>The Role of Analytical Methods in Scientific Investigation</h3>
+                <p>Examining how structured analytical techniques clarify chemical composition and guide scientific decision-making.</p>
+                <a href="blog.html" class="ls-service-link" style="color:#45B8B0;">
+                  <span>Read More</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Two Supporting Editorial Topics -->
+          <div class="col-lg-6 d-flex flex-column gap-4">
+            <article class="ls2-editorial-side flex-fill ls-reveal">
+              <div class="ls2-editorial-side-img">
+                <img src="assets/images/blog-material.jpg" alt="Material properties laboratory evaluation">
+              </div>
+              <div class="d-flex flex-column justify-content-center">
+                <div><span class="ls-category-tag">Material Testing</span></div>
+                <h3 class="h5 mb-2">Understanding Material Properties Through Laboratory Evaluation</h3>
+                <p class="small text-secondary mb-3">A closer look at how mechanical and structural evaluation reveal material behavior under test conditions.</p>
+                <a href="blog.html" class="ls-service-link">
+                  <span>Read More</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+
+            <article class="ls2-editorial-side flex-fill ls-reveal">
+              <div class="ls2-editorial-side-img">
+                <img src="assets/images/blog-environmental.jpg" alt="Environmental sample assessment">
+              </div>
+              <div class="d-flex flex-column justify-content-center">
+                <div><span class="ls-category-tag">Environmental Testing</span></div>
+                <h3 class="h5 mb-2">Why Environmental Sample Assessment Matters</h3>
+                <p class="small text-secondary mb-3">Exploring the role of careful water and soil testing in supporting environmental understanding.</p>
+                <a href="blog.html" class="ls-service-link">
+                  <span>Read More</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 8: Final CTA – Let's Explore What's Possible
+         ================================================================ -->
+    <section class="ls-section pt-0" id="explore-cta" data-ls-deco="cta-net">
+      <div class="container">
+        <div class="ls-cta-band ls-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="ls-eyebrow ls-eyebrow-light">LET'S EXPLORE WHAT'S POSSIBLE</span>
+              <h2>Have a Scientific Challenge to Explore?</h2>
+              <p>
+                Whether you are planning a laboratory investigation, evaluating a sample or exploring research collaboration, LabSphere welcomes your enquiry.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <button type="button" class="ls-btn ls-btn-primary" data-ls-open-testing>
+                  <span>Submit Testing Request</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                  </svg>
+                </button>
+                <a href="contact.html" class="ls-btn ls-btn-outline-light">
+                  <span>Connect With Our Team</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="ls-cta-illustration">
+                <div class="ls-tube-stage">
+                  <span class="ls-tube-orbit" aria-hidden="true"></span>
+                  <span class="ls-tube-halo" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--1" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--2" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--3" aria-hidden="true"></span>
+                  <div class="ls-tube-medallion">
+                    <img src="assets/images/test-tube.png" alt="Laboratory sample test tube" class="ls-tube-img">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer Mount -->
+  <div id="ls-footer-mount"></div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="ls-back-to-top" id="lsBackToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Reusable Components & Controllers -->
+  <script src="js/testing-request.js"></script>
+  <script src="components/navbar.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/home2.js"></script>
+</body>
+</html>

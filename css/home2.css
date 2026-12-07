@@ -1,0 +1,930 @@
+/* ==========================================================================
+   LabSphere - Home 2 Page Styles
+   Continues Home 1 Design System with Distinct Section Compositions
+   ========================================================================== */
+
+/* Section 1: Hero – Science in Motion */
+.ls2-hero {
+  position: relative;
+  min-height: var(--hero-min-height);
+  display: flex;
+  align-items: center;
+  padding-top: var(--hero-pad-top);
+  padding-bottom: var(--hero-pad-bottom);
+  background: linear-gradient(125deg, #061421 0%, #0A2033 48%, #102D46 100%);
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.ls2-hero-mesh {
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(circle at 18% 25%, rgba(69, 184, 176, 0.18) 0%, transparent 42%),
+    radial-gradient(circle at 82% 72%, rgba(8, 127, 140, 0.24) 0%, transparent 48%),
+    linear-gradient(to right, rgba(69, 184, 176, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(69, 184, 176, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 56px 56px, 56px 56px;
+  pointer-events: none;
+}
+
+.ls2-hero-title {
+  font-size: clamp(2.25rem, 4.3vw, 4rem);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.09;
+  letter-spacing: -0.025em;
+  margin-bottom: 1.35rem;
+}
+
+.ls2-hero-indicator {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(69, 184, 176, 0.28);
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #D2E4EF;
+  backdrop-filter: blur(8px);
+}
+
+.ls2-hero-indicator span.ls-sep {
+  color: var(--ls-aqua);
+}
+
+/* Layered Geometric Hero Visual */
+.ls2-hero-stage {
+  position: relative;
+  padding: 1.25rem;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ls2-hero-geo-back {
+  position: absolute;
+  top: 6%;
+  inset-inline-end: 4%;
+  width: 78%;
+  height: 82%;
+  border-radius: var(--radius-xl);
+  border: 1.5px dashed rgba(69, 184, 176, 0.42);
+  background: linear-gradient(145deg, rgba(8, 127, 140, 0.14), rgba(69, 184, 176, 0.03));
+  transform: rotate(3deg);
+  pointer-events: none;
+}
+
+[dir="rtl"] .ls2-hero-geo-back {
+  transform: rotate(-3deg);
+}
+
+.ls2-hero-main-card {
+  position: relative;
+  width: 88%;
+  aspect-ratio: 4 / 4.2;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid rgba(69, 184, 176, 0.4);
+  box-shadow: 0 28px 64px rgba(0, 0, 0, 0.48);
+  z-index: 2;
+}
+
+.ls2-hero-main-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.ls2-hero-float-card {
+  position: absolute;
+  bottom: 12px;
+  inset-inline-start: 0;
+  z-index: 4;
+  width: min(290px, 84%);
+  padding: 1rem 1.2rem;
+  border-radius: var(--radius-md);
+  background: rgba(8, 27, 43, 0.86);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(69, 184, 176, 0.4);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.42);
+  animation: lsFloat 6s ease-in-out infinite;
+}
+
+.ls2-hero-float-top {
+  position: absolute;
+  top: 14px;
+  inset-inline-end: 0;
+  z-index: 4;
+  padding: 0.7rem 1rem;
+  border-radius: 50px;
+  background: rgba(8, 127, 140, 0.88);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-size: 0.76rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+/* ==========================================================================
+   Section 2: Our Scientific Approach (Interactive Orbital Process Flow)
+   ========================================================================== */
+.ls2-orbital-flow {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 310px 1fr;
+  align-items: center;
+  gap: 2.25rem;
+  margin-top: 2.5rem;
+  min-height: 460px;
+}
+
+.ls2-orbital-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+[dir="rtl"] .ls2-orbital-svg {
+  transform: scaleX(-1);
+}
+
+.ls2-flow-track {
+  stroke: var(--border-accent);
+  stroke-width: 1.75;
+  stroke-dasharray: 5 5;
+  opacity: 0.55;
+}
+
+.ls2-flow-active {
+  stroke: url(#ls2FlowGrad);
+  stroke-width: 2.8;
+  stroke-dasharray: 10 6;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  animation: lsDashFlow 2.2s linear infinite;
+}
+
+.ls2-flow-active.is-active {
+  opacity: 1;
+  filter: drop-shadow(0 0 6px rgba(69, 184, 176, 0.55));
+}
+
+.ls2-orbital-col {
+  display: flex;
+  flex-direction: column;
+  gap: 2.25rem;
+  position: relative;
+  z-index: 2;
+}
+
+.ls2-orbital-card {
+  position: relative;
+  padding: 1.55rem 1.65rem;
+  border-radius: var(--radius-lg);
+  background: var(--glass-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+  outline: none;
+}
+
+.ls2-orbital-card:hover,
+.ls2-orbital-card.is-active,
+.ls2-orbital-card:focus-visible {
+  transform: translateY(-4px);
+  border-color: var(--ls-teal);
+  box-shadow: var(--shadow-card);
+}
+
+[data-theme="dark"] .ls2-orbital-card:hover,
+[data-theme="dark"] .ls2-orbital-card.is-active,
+[data-theme="dark"] .ls2-orbital-card:focus-visible {
+  border-color: var(--ls-aqua);
+  box-shadow: 0 18px 42px rgba(0, 0, 0, 0.45), 0 0 22px rgba(69, 184, 176, 0.16);
+}
+
+.ls2-orbital-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.9rem;
+}
+
+.ls2-method-node {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--ls-navy) 0%, var(--ls-teal) 100%);
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.96rem;
+  display: grid;
+  place-items: center;
+  box-shadow: 0 8px 20px rgba(8, 127, 140, 0.25);
+  transition: var(--transition-smooth);
+}
+
+.ls2-orbital-card.is-active .ls2-method-node,
+.ls2-orbital-card:hover .ls2-method-node {
+  background: linear-gradient(135deg, var(--ls-teal) 0%, var(--ls-aqua) 100%);
+  transform: scale(1.08);
+}
+
+.ls2-stage-pill {
+  font-family: var(--font-heading);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.28rem 0.7rem;
+  border-radius: 50px;
+  background: rgba(8, 127, 140, 0.1);
+  color: var(--ls-teal);
+}
+
+[data-theme="dark"] .ls2-stage-pill {
+  background: rgba(69, 184, 176, 0.16);
+  color: var(--ls-aqua);
+}
+
+.ls2-orbital-card h3 {
+  font-size: 1.24rem;
+  margin-bottom: 0.5rem;
+}
+
+.ls2-orbital-card p {
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+  margin-bottom: 0;
+}
+
+/* Central Scientific Investigation Core */
+.ls2-orbital-core {
+  position: relative;
+  width: 290px;
+  height: 290px;
+  margin-inline: auto;
+  display: grid;
+  place-items: center;
+  z-index: 2;
+}
+
+.ls2-core-ring {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.ls2-core-ring--outer {
+  inset: 0;
+  border: 1.5px dashed rgba(8, 127, 140, 0.42);
+  animation: lsSpin 28s linear infinite;
+}
+
+[data-theme="dark"] .ls2-core-ring--outer {
+  border-color: rgba(69, 184, 176, 0.45);
+}
+
+.ls2-core-ring--inner {
+  inset: 22px;
+  border: 2px solid transparent;
+  border-top-color: var(--ls-aqua);
+  border-bottom-color: var(--ls-teal);
+  opacity: 0.75;
+  animation: lsSpinReverse 18s linear infinite;
+}
+
+.ls2-core-chamber {
+  position: relative;
+  width: 204px;
+  height: 204px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 32% 28%, var(--bg-surface) 0%, var(--bg-ice) 100%);
+  border: 2px solid var(--border-accent);
+  box-shadow:
+    var(--shadow-card),
+    0 0 36px rgba(69, 184, 176, 0.18);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1.25rem;
+  z-index: 2;
+}
+
+[data-theme="dark"] .ls2-core-chamber {
+  background: radial-gradient(circle at 32% 28%, #143754 0%, #081B2B 100%);
+  box-shadow:
+    0 22px 48px rgba(0, 0, 0, 0.5),
+    0 0 38px rgba(69, 184, 176, 0.25);
+}
+
+.ls2-core-flask {
+  width: 54px;
+  height: 54px;
+  color: var(--ls-navy);
+  margin-bottom: 0.35rem;
+}
+
+[data-theme="dark"] .ls2-core-flask {
+  color: #FFFFFF;
+}
+
+.ls2-core-step-num {
+  font-family: var(--font-heading);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--ls-teal);
+}
+
+[data-theme="dark"] .ls2-core-step-num {
+  color: var(--ls-aqua);
+}
+
+.ls2-core-step-label {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 0.1rem;
+}
+
+/* Perimeter Connection Nodes */
+.ls2-conn-node {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--bg-surface);
+  border: 2.5px solid var(--ls-teal);
+  z-index: 3;
+  transition: transform 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ls2-conn-node.is-active {
+  background: var(--ls-aqua);
+  border-color: #FFFFFF;
+  transform: scale(1.25);
+  box-shadow: 0 0 14px var(--ls-aqua);
+}
+
+.ls2-conn-node--1 { top: 24%; inset-inline-start: 10%; }
+.ls2-conn-node--2 { top: 24%; inset-inline-end: 10%; }
+.ls2-conn-node--3 { bottom: 24%; inset-inline-end: 10%; }
+.ls2-conn-node--4 { bottom: 24%; inset-inline-start: 10%; }
+
+/* Floating Particles around Core */
+.ls2-core-particle {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ls-aqua);
+  opacity: 0.65;
+  pointer-events: none;
+  animation: lsFloat 5s ease-in-out infinite;
+}
+
+.ls2-core-particle--1 { top: 6%; inset-inline-start: 46%; }
+.ls2-core-particle--2 { bottom: 8%; inset-inline-end: 36%; width: 5px; height: 5px; animation-delay: -2s; }
+.ls2-core-particle--3 { top: 52%; inset-inline-start: 2%; width: 6px; height: 6px; animation-delay: -3.5s; }
+
+@keyframes lsDashFlow {
+  to { stroke-dashoffset: -32; }
+}
+
+@keyframes lsSpinReverse {
+  to { transform: rotate(-360deg); }
+}
+
+/* ==========================================================================
+   Section 3: Application Areas (Asymmetrical 4-Part Showcase)
+   ========================================================================== */
+.ls2-impact-grid {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: 1.4rem;
+}
+
+.ls2-impact-card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  min-height: 300px;
+  display: flex;
+  align-items: flex-end;
+  box-shadow: var(--shadow-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.ls2-impact-card--wide {
+  grid-column: span 7;
+}
+
+.ls2-impact-card--narrow {
+  grid-column: span 5;
+}
+
+.ls2-impact-card img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.ls2-impact-card:hover img {
+  transform: scale(1.07);
+}
+
+.ls2-impact-overlay {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 1.9rem;
+  background: linear-gradient(180deg, rgba(8, 27, 43, 0.08) 0%, rgba(8, 27, 43, 0.92) 72%);
+  color: #FFFFFF;
+}
+
+.ls2-impact-num {
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--ls-aqua);
+  display: block;
+  margin-bottom: 0.45rem;
+}
+
+.ls2-impact-overlay h3 {
+  color: #FFFFFF;
+  font-size: 1.35rem;
+  margin-bottom: 0.45rem;
+}
+
+.ls2-impact-overlay p {
+  color: #C9DAE6;
+  font-size: 0.94rem;
+  margin-bottom: 0;
+  max-width: 44ch;
+}
+
+.ls2-corner-accent {
+  position: absolute;
+  top: 16px;
+  inset-inline-end: 16px;
+  width: 28px;
+  height: 28px;
+  border-top: 2px solid var(--ls-aqua);
+  border-inline-end: 2px solid var(--ls-aqua);
+  z-index: 3;
+  transition: transform 0.35s ease;
+}
+
+.ls2-impact-card:hover .ls2-corner-accent {
+  transform: scale(1.18);
+}
+
+/* ==========================================================================
+   Section 4: Advanced Analytical Capabilities (Interactive Hotspots)
+   ========================================================================== */
+.ls2-cap-section {
+  background: linear-gradient(160deg, #081B2B 0%, #102D46 65%, #0B2438 100%);
+  color: #FFFFFF;
+}
+
+.ls2-cap-section h2,
+.ls2-cap-section h3 {
+  color: #FFFFFF;
+}
+
+.ls2-hotspot-stage {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid rgba(69, 184, 176, 0.35);
+  box-shadow: 0 24px 55px rgba(0, 0, 0, 0.42);
+  aspect-ratio: 16 / 10;
+}
+
+.ls2-hotspot-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ls2-hotspot-dot {
+  position: absolute;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  background: rgba(8, 127, 140, 0.92);
+  color: #FFFFFF;
+  font-family: var(--font-heading);
+  font-size: 0.78rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  z-index: 4;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 0 0 0 rgba(69, 184, 176, 0.75);
+  animation: lsPulse 2.4s infinite;
+  transition: transform 0.25s ease, background-color 0.25s ease;
+}
+
+.ls2-hotspot-dot.is-active,
+.ls2-hotspot-dot:hover {
+  background: var(--ls-aqua);
+  color: var(--ls-navy-dark);
+  transform: translate(-50%, -50%) scale(1.14);
+}
+
+.ls2-hotspot-dot--1 { top: 38%; left: 28%; }
+.ls2-hotspot-dot--2 { top: 54%; left: 54%; }
+.ls2-hotspot-dot--3 { top: 34%; left: 76%; }
+
+.ls2-cap-card {
+  padding: 1.4rem 1.55rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(69, 184, 176, 0.2);
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.ls2-cap-card:hover,
+.ls2-cap-card.is-active {
+  background: rgba(69, 184, 176, 0.14);
+  border-color: var(--ls-aqua);
+  transform: translateX(6px);
+}
+
+[dir="rtl"] .ls2-cap-card:hover,
+[dir="rtl"] .ls2-cap-card.is-active {
+  transform: translateX(-6px);
+}
+
+.ls2-cap-card p {
+  color: #C2D4E2;
+  font-size: 0.92rem;
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   Section 5: Research Collaboration (3-Column Connected Cards)
+   ========================================================================== */
+.ls2-collab-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition-smooth);
+}
+
+.ls2-collab-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--ls-teal);
+  box-shadow: var(--shadow-card);
+}
+
+.ls2-collab-img {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  position: relative;
+}
+
+.ls2-collab-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+}
+
+.ls2-collab-card:hover .ls2-collab-img img {
+  transform: scale(1.07);
+}
+
+.ls2-collab-num {
+  position: absolute;
+  bottom: 12px;
+  inset-inline-start: 14px;
+  padding: 0.25rem 0.7rem;
+  border-radius: 50px;
+  background: rgba(8, 27, 43, 0.82);
+  color: var(--ls-aqua);
+  font-family: var(--font-heading);
+  font-size: 0.76rem;
+  font-weight: 700;
+  border: 1px solid rgba(69, 184, 176, 0.4);
+}
+
+.ls2-collab-body {
+  padding: 1.6rem;
+  flex: 1;
+}
+
+.ls2-collab-body h3 {
+  font-size: 1.24rem;
+  margin-bottom: 0.55rem;
+}
+
+.ls2-collab-body p {
+  color: var(--text-secondary);
+  font-size: 0.94rem;
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   Section 6: From Sample to Scientific Report (5-Step Workflow)
+   ========================================================================== */
+.ls2-workflow-wrap {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.15rem;
+  margin-top: 2.5rem;
+}
+
+.ls2-workflow-line {
+  position: absolute;
+  top: 28px;
+  inset-inline: 8%;
+  height: 3px;
+  background: var(--border-subtle);
+  border-radius: 3px;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.ls2-workflow-progress {
+  height: 100%;
+  width: 20%;
+  background: linear-gradient(90deg, var(--ls-teal), var(--ls-aqua));
+  transition: width 0.5s ease;
+}
+
+.ls2-workflow-step {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.ls2-workflow-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: var(--bg-surface);
+  border: 2px solid var(--border-accent);
+  color: var(--ls-teal);
+  display: grid;
+  place-items: center;
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition-smooth);
+}
+
+[data-theme="dark"] .ls2-workflow-icon {
+  color: var(--ls-aqua);
+}
+
+.ls2-workflow-step.is-active .ls2-workflow-icon,
+.ls2-workflow-step:hover .ls2-workflow-icon {
+  background: linear-gradient(135deg, var(--ls-teal), var(--ls-aqua));
+  border-color: transparent;
+  color: #FFFFFF;
+  transform: scale(1.1);
+}
+
+.ls2-workflow-num {
+  font-family: var(--font-heading);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--ls-teal);
+  margin-bottom: 0.3rem;
+}
+
+[data-theme="dark"] .ls2-workflow-num {
+  color: var(--ls-aqua);
+}
+
+.ls2-workflow-step h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.45rem;
+}
+
+.ls2-workflow-step p {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   Section 7: Scientific Knowledge & Insights (Featured + 2 Supporting)
+   ========================================================================== */
+.ls2-editorial-featured {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  min-height: 430px;
+  display: flex;
+  align-items: flex-end;
+  box-shadow: var(--shadow-card);
+}
+
+.ls2-editorial-featured img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.ls2-editorial-featured:hover img {
+  transform: scale(1.05);
+}
+
+.ls2-editorial-overlay {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  padding: 2.2rem;
+  background: linear-gradient(180deg, rgba(8, 27, 43, 0.08) 0%, rgba(8, 27, 43, 0.93) 68%);
+  color: #FFFFFF;
+}
+
+.ls2-editorial-overlay h3 {
+  color: #FFFFFF;
+  font-size: clamp(1.35rem, 1.8vw, 1.68rem);
+  margin-bottom: 0.7rem;
+}
+
+.ls2-editorial-overlay p {
+  color: #C9DAE6;
+  max-width: 48ch;
+  margin-bottom: 1.15rem;
+}
+
+.ls2-editorial-side {
+  display: flex;
+  gap: 1.25rem;
+  padding: 1.25rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  transition: var(--transition-smooth);
+}
+
+.ls2-editorial-side:hover {
+  border-color: var(--ls-teal);
+  transform: translateY(-4px);
+}
+
+.ls2-editorial-side-img {
+  width: 155px;
+  flex-shrink: 0;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.ls2-editorial-side-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.ls2-editorial-side:hover .ls2-editorial-side-img img {
+  transform: scale(1.07);
+}
+
+/* ==========================================================================
+   Section 8: Final CTA – Let's Explore What's Possible
+   ========================================================================== */
+.ls2-final-cta {
+  position: relative;
+  background: linear-gradient(135deg, #061421 0%, #102D46 55%, #087F8C 100%);
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.ls2-final-cta h2 {
+  color: #FFFFFF;
+}
+
+.ls2-final-cta p {
+  color: #D2E3EE;
+  max-width: 52ch;
+}
+
+.ls2-final-visual {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid rgba(69, 184, 176, 0.4);
+  box-shadow: 0 24px 55px rgba(0, 0, 0, 0.42);
+  aspect-ratio: 16 / 11;
+}
+
+.ls2-final-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ==========================================================================
+   Home 2 Responsive Adjustments
+   ========================================================================== */
+@media (max-width: 991.98px) {
+  .ls2-orbital-flow {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+    min-height: auto;
+  }
+
+  .ls2-orbital-svg,
+  .ls2-workflow-line {
+    display: none;
+  }
+
+  .ls2-orbital-core {
+    order: -1;
+    width: 230px;
+    height: 230px;
+  }
+
+  .ls2-core-chamber {
+    width: 168px;
+    height: 168px;
+  }
+
+  .ls2-orbital-col {
+    display: contents;
+  }
+
+  .ls2-orbital-card[data-method-stage="1"] { order: 1; }
+  .ls2-orbital-card[data-method-stage="2"] { order: 2; }
+  .ls2-orbital-card[data-method-stage="3"] { order: 3; }
+  .ls2-orbital-card[data-method-stage="4"] { order: 4; }
+
+  .ls2-impact-card--wide,
+  .ls2-impact-card--narrow {
+    grid-column: span 12;
+  }
+
+  .ls2-workflow-wrap {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .ls2-workflow-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .ls2-editorial-side {
+    flex-direction: column;
+  }
+
+  .ls2-editorial-side-img {
+    width: 100%;
+    height: 190px;
+  }
+
+  .ls2-hero-stage {
+    min-height: 360px;
+  }
+}

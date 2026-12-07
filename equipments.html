@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="LabSphere Equipments — Precision Instruments. Deeper Scientific Understanding. Explore analytical, material, environmental, and sample preparation instruments.">
+  <title>Equipments | LabSphere Scientific Research &amp; Laboratory Solutions</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Sora & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Sora:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Shared LabSphere Stylesheets + Equipment Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/blog.css">
+  <link rel="stylesheet" href="css/equipments.css">
+
+  <!-- Apply saved theme & direction before paint -->
+  <script src="js/theme.js"></script>
+  <script src="js/direction.js"></script>
+</head>
+
+<body>
+  <!-- Page Loader -->
+  <div class="ls-page-loader" id="lsPageLoader" aria-hidden="true">
+    <div class="ls-loader-orbit"></div>
+  </div>
+
+  <!-- Reusable Navbar Mount (Equipments Active) -->
+  <div id="ls-navbar-mount" data-active-page="equipments"></div>
+
+  <main>
+    <!-- ================================================================
+         Section 1: Equipment Hero
+         ================================================================ -->
+    <section class="lse-hero" id="equipment-hero">
+      <div class="ls-hero-grid-overlay" aria-hidden="true"></div>
+      <canvas class="ls-hero-particles" id="lsHeroParticles" aria-hidden="true"></canvas>
+
+      <div class="container position-relative" style="z-index: 3;">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+
+
+            <div class="ls-hero-pill">
+              <span class="ls-pulse-dot" aria-hidden="true"></span>
+              <span>LABSPHERE FACILITIES</span>
+            </div>
+
+            <h1 class="lse-hero-title">
+              Precision Instruments. <span class="ls-gradient-text">Deeper Scientific Understanding.</span>
+            </h1>
+
+            <p class="ls-hero-desc">
+              Explore the scientific instruments and laboratory facilities that support analytical investigation,
+              material evaluation and research-oriented testing across LabSphere's laboratory service areas.
+            </p>
+
+            <div class="ls-hero-actions mb-0">
+              <a href="#equipment-directory" class="ls-btn ls-btn-primary">
+                <span>Explore Our Equipment</span>
+                <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+              <button type="button" class="ls-btn ls-btn-outline-light" data-ls-open-testing>
+                <span>Submit Testing Request</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="lse-hero-frame">
+              <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Laboratory_2_Analytical_Chemistry_Dept_Gdansk_University_of_Technology.jpg?width=1100"
+                alt="Analytical chemistry laboratory instruments and workstations" decoding="async">
+              <div class="ls-scan-line" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 2: Inside Our Laboratory
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid" id="inside-laboratory" data-ls-deco="orbit">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 ls-reveal">
+            <div class="lse-lab-frame">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chemistry_lab_of_IISER_Pune.jpg?width=1000"
+                alt="Modern scientific research laboratory interior" loading="lazy" decoding="async">
+            </div>
+          </div>
+
+          <div class="col-lg-6 ls-reveal">
+            <span class="ls-eyebrow">OUR LABORATORY ENVIRONMENT</span>
+            <h2 class="ls-section-title">A Space Designed for Scientific Investigation.</h2>
+            <p class="ls-section-desc mb-3">
+              Laboratory environments bring together specialized instruments, organized sample-handling practices and
+              systematic analytical procedures.
+            </p>
+            <p class="ls-section-desc mb-4">
+              LabSphere's equipment showcase highlights the types of scientific facilities and technologies relevant to
+              its testing and research areas.
+            </p>
+
+            <div class="d-grid gap-3">
+              <div class="lse-cap-num-item">
+                <span class="lse-cap-badge">01</span>
+                <span>Analytical Investigation</span>
+              </div>
+              <div class="lse-cap-num-item">
+                <span class="lse-cap-badge">02</span>
+                <span>Material Evaluation</span>
+              </div>
+              <div class="lse-cap-num-item">
+                <span class="lse-cap-badge">03</span>
+                <span>Environmental Assessment</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 3: Explore Our Equipment Categories
+         ================================================================ -->
+    <section class="ls-section ls-section-ice" id="equipment-categories">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-5 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">SCIENTIFIC INSTRUMENT COLLECTION</span>
+            <h2 class="ls-section-title mb-2">Technology for Every Stage of Investigation.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="ls-section-desc mb-0">
+              Explore instrument categories associated with different laboratory testing and analytical activities.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-6 ls-reveal">
+            <article class="lse-cat-card">
+              <div class="lse-cat-media">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/ICP_spectrometer.jpg?width=900"
+                  alt="Chemical analysis spectroscopy instrument" loading="lazy" decoding="async">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="ls-category-tag align-self-start">Category 01</span>
+                <h3 class="h4 mb-2">Chemical Analysis Equipment</h3>
+                <p class="small text-secondary mb-3">Scientific instruments used for examining chemical composition,
+                  identifying relevant properties and supporting analytical investigation.</p>
+                <div class="lse-cat-pills">
+                  <span>UV-Vis Spectrophotometer</span><span>FTIR Spectrometer</span><span>Analytical
+                    Balance</span><span>pH Meter</span>
+                </div>
+                <button type="button" class="ls-btn ls-btn-outline-teal mt-auto align-self-start"
+                  data-lse-jump-cat="Chemical Analysis">Explore Equipment</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-6 ls-reveal">
+            <article class="lse-cat-card">
+              <div class="lse-cat-media">
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Compression_test-Universal_testing_machine.jpg?width=900"
+                  alt="Material testing compression equipment" loading="lazy" decoding="async">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="ls-category-tag align-self-start">Category 02</span>
+                <h3 class="h4 mb-2">Material Testing Equipment</h3>
+                <p class="small text-secondary mb-3">Instruments associated with evaluating physical characteristics,
+                  material behaviour and relevant mechanical properties.</p>
+                <div class="lse-cat-pills">
+                  <span>Universal Testing Machine</span><span>Hardness Tester</span><span>Metallurgical
+                    Microscope</span><span>Digital Caliper</span>
+                </div>
+                <button type="button" class="ls-btn ls-btn-outline-teal mt-auto align-self-start"
+                  data-lse-jump-cat="Material Testing">Explore Equipment</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-6 ls-reveal">
+            <article class="lse-cat-card">
+              <div class="lse-cat-media">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/ChemistryLabIITBhilai.jpg?width=900"
+                  alt="Environmental sample testing laboratory" loading="lazy" decoding="async">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="ls-category-tag align-self-start">Category 03</span>
+                <h3 class="h4 mb-2">Environmental Testing Equipment</h3>
+                <p class="small text-secondary mb-3">Equipment associated with examining environmental samples and
+                  supporting water and soil assessment.</p>
+                <div class="lse-cat-pills">
+                  <span>Turbidity Meter</span><span>Conductivity Meter</span><span>Dissolved Oxygen Meter</span>
+                </div>
+                <button type="button" class="ls-btn ls-btn-outline-teal mt-auto align-self-start"
+                  data-lse-jump-cat="Environmental Testing">Explore Equipment</button>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-lg-6 ls-reveal">
+            <article class="lse-cat-card">
+              <div class="lse-cat-media">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Micropipette_Rack.jpg?width=900"
+                  alt="Precision micropipettes and sample preparation tools" loading="lazy" decoding="async">
+              </div>
+              <div class="p-4 d-flex flex-column flex-grow-1">
+                <span class="ls-category-tag align-self-start">Category 04</span>
+                <h3 class="h4 mb-2">Sample Preparation &amp; Analysis</h3>
+                <p class="small text-secondary mb-3">Laboratory equipment used in sample preparation, handling,
+                  observation and analytical examination.</p>
+                <div class="lse-cat-pills">
+                  <span>Laboratory Centrifuge</span><span>Hot Air Oven</span><span>Laboratory Microscope</span>
+                </div>
+                <button type="button" class="ls-btn ls-btn-outline-teal mt-auto align-self-start"
+                  data-lse-jump-cat="Sample Preparation & Analysis">Explore Equipment</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 4: Complete Equipment Collection
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid" id="equipment-directory" data-ls-deco="hex">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-4 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">INSTRUMENT DIRECTORY</span>
+            <h2 class="ls-section-title mb-2">Explore Instruments Behind the Science.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="ls-section-desc mb-0">
+              Discover the instruments and equipment categories associated with laboratory preparation, sample
+              examination and scientific evaluation.
+            </p>
+          </div>
+        </div>
+
+        <!-- Filters & Search -->
+        <div class="lsb-filter-bar ls-reveal">
+          <div class="lsb-cat-scroll" role="tablist" aria-label="Equipment Categories">
+            <button type="button" class="lsb-cat-btn is-active" data-lse-filter="All Equipment">All Equipment</button>
+            <button type="button" class="lsb-cat-btn" data-lse-filter="Chemical Analysis">Chemical Analysis</button>
+            <button type="button" class="lsb-cat-btn" data-lse-filter="Material Testing">Material Testing</button>
+            <button type="button" class="lsb-cat-btn" data-lse-filter="Environmental Testing">Environmental
+              Testing</button>
+            <button type="button" class="lsb-cat-btn" data-lse-filter="Sample Preparation & Analysis">Sample Preparation
+              &amp; Analysis</button>
+          </div>
+
+          <div class="lsb-search-wrap">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input type="search" class="lsb-search-input" id="lseSearchInput"
+              placeholder="Search instruments, applications..." aria-label="Search equipment">
+          </div>
+        </div>
+
+        <!-- Dynamic Directory Grid -->
+        <div class="row g-4" id="lseDirectoryGrid"></div>
+
+        <!-- No Results State -->
+        <div class="text-center py-5 d-none" id="lseNoResults">
+          <h3 class="h4 mb-2">No Matching Instruments Found</h3>
+          <p class="text-secondary mb-3">Try adjusting your search keywords or selecting a different equipment category.
+          </p>
+          <button type="button" class="ls-btn ls-btn-outline-teal" id="lseResetFilters">Reset Filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 5: Featured Equipment Spotlight
+         ================================================================ -->
+    <section class="ls-section ls-section-ice" id="equipment-spotlight">
+      <div class="container">
+        <div class="row mb-5 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow">TECHNOLOGY IN FOCUS</span>
+            <h2 class="ls-section-title mb-0">Take a Closer Look at Laboratory Technology.</h2>
+          </div>
+        </div>
+
+        <!-- Spotlight 01 -->
+        <div class="lse-spot-row ls-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <div class="lse-spot-img">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/DU640_spectrophotometer.jpg?width=1000"
+                  alt="Beckman DU640 UV-Visible Spectrophotometer" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="lse-spot-num">01</div>
+              <span class="ls-category-tag">Chemical Analysis</span>
+              <h3 class="h3 mb-3">UV-Visible Spectrophotometer</h3>
+              <p class="ls-section-desc mb-0">
+                An analytical instrument associated with examining how samples interact with ultraviolet and visible
+                light, supporting selected spectroscopic investigations.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Spotlight 02 -->
+        <div class="lse-spot-row ls-reveal">
+          <div class="row align-items-center g-4 flex-lg-row-reverse">
+            <div class="col-lg-6">
+              <div class="lse-spot-img">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Chemistry-lab.JPG?width=1000"
+                  alt="Laboratory material evaluation workstation" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="lse-spot-num">02</div>
+              <span class="ls-category-tag">Material Testing</span>
+              <h3 class="h3 mb-3">Universal Testing Machine</h3>
+              <p class="ls-section-desc mb-0">
+                A material testing system used to investigate mechanical behaviour through controlled testing
+                procedures, depending on the configured test method.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Spotlight 03 -->
+        <div class="lse-spot-row mb-0 ls-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-6">
+              <div class="lse-spot-img">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Light_Optical_Microscope.jpg?width=1000"
+                  alt="Optical analytical microscope" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="lse-spot-num">03</div>
+              <span class="ls-category-tag">Sample Preparation &amp; Analysis</span>
+              <h3 class="h3 mb-3">Analytical Microscope</h3>
+              <p class="ls-section-desc mb-0">
+                A scientific observation instrument that supports detailed visual examination of specimens and material
+                characteristics.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 6: Equipment & Laboratory Services Connection
+         ================================================================ -->
+    <section class="ls-section lse-conn-section" id="equipment-services" data-ls-deco="network">
+      <div class="container">
+        <div class="row mb-5 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow ls-eyebrow-light">EQUIPMENT MEETS INVESTIGATION</span>
+            <h2 class="ls-section-title mb-3">Supporting Every Scientific Service.</h2>
+            <p class="ls-section-desc mb-0" style="color:#C2D5E3;">
+              Different testing objectives require different approaches to sample preparation, examination and
+              analytical evaluation. Explore how equipment categories relate to LabSphere's established laboratory
+              service areas.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4 ls-reveal">
+          <div class="col-lg-3 col-md-6">
+            <div class="lse-conn-card">
+              <span class="ls-category-tag align-self-start">01 &bull; Service</span>
+              <h3 class="h5 mb-3">Chemical Analysis</h3>
+              <ul class="lse-conn-list">
+                <li>Spectrophotometers</li>
+                <li>FTIR instruments</li>
+                <li>Analytical balances</li>
+                <li>pH meters</li>
+              </ul>
+              <a href="service-details.html?id=chemical-analysis" class="ls-service-link" style="color:#45B8B0;">Explore
+                Chemical Analysis →</a>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="lse-conn-card">
+              <span class="ls-category-tag align-self-start">02 &bull; Service</span>
+              <h3 class="h5 mb-3">Material Testing</h3>
+              <ul class="lse-conn-list">
+                <li>Universal Testing Machines</li>
+                <li>Hardness Testers</li>
+                <li>Metallurgical Microscopes</li>
+                <li>Dimensional Instruments</li>
+              </ul>
+              <a href="service-details.html?id=material-testing" class="ls-service-link" style="color:#45B8B0;">Explore
+                Material Testing →</a>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="lse-conn-card">
+              <span class="ls-category-tag align-self-start">03 &bull; Service</span>
+              <h3 class="h5 mb-3">Environmental Testing</h3>
+              <ul class="lse-conn-list">
+                <li>Turbidity Meters</li>
+                <li>Conductivity Meters</li>
+                <li>Dissolved Oxygen Meters</li>
+                <li>Water Quality Instruments</li>
+              </ul>
+              <a href="service-details.html?id=environmental-testing" class="ls-service-link"
+                style="color:#45B8B0;">Explore Environmental Testing →</a>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="lse-conn-card">
+              <span class="ls-category-tag align-self-start">04 &bull; Service</span>
+              <h3 class="h5 mb-3">Sample Analysis</h3>
+              <ul class="lse-conn-list">
+                <li>Centrifuges</li>
+                <li>Microscopes</li>
+                <li>Sample Preparation Equipment</li>
+                <li>Precision Pipettes</li>
+              </ul>
+              <a href="service-details.html?id=sample-analysis" class="ls-service-link" style="color:#45B8B0;">Explore
+                Sample Analysis →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 7: Laboratory Equipment & Scientific Workflow
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid" id="equipment-workflow" data-ls-deco="nodes">
+      <div class="container">
+        <div class="row mb-5 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow">FROM PREPARATION TO EVALUATION</span>
+            <h2 class="ls-section-title mb-0">Every Instrument Has a Role in Scientific Investigation.</h2>
+          </div>
+        </div>
+
+        <div class="row g-4 ls-reveal">
+          <div class="col-lg-3 col-md-6">
+            <div class="lse-wf-step">
+              <span class="lss-step-num">01</span>
+              <h3 class="h5 mb-2">Sample Preparation</h3>
+              <p class="small text-secondary mb-0">Samples are organized and prepared according to the intended
+                analytical or testing procedure.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="lse-wf-step">
+              <span class="lss-step-num">02</span>
+              <h3 class="h5 mb-2">Instrument Selection</h3>
+              <p class="small text-secondary mb-0">Appropriate instrument categories are identified based on the testing
+                objective.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="lse-wf-step">
+              <span class="lss-step-num">03</span>
+              <h3 class="h5 mb-2">Scientific Examination</h3>
+              <p class="small text-secondary mb-0">Samples undergo relevant examination using suitable laboratory
+                approaches.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <div class="lse-wf-step">
+              <span class="lss-step-num">04</span>
+              <h3 class="h5 mb-2">Result Documentation</h3>
+              <p class="small text-secondary mb-0">Observations and findings are organized for reporting and further
+                interpretation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 8: Equipment Enquiry CTA
+         ================================================================ -->
+    <section class="ls-section pt-0" id="equipment-cta" data-ls-deco="cta-net">
+      <div class="container">
+        <div class="ls-cta-band ls-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-7">
+              <span class="ls-eyebrow ls-eyebrow-light">LET'S DISCUSS YOUR REQUIREMENTS</span>
+              <h2>Looking for the Right Laboratory Testing Capability?</h2>
+              <p>
+                Whether you have a specific testing objective or would like to understand the equipment categories
+                relevant to your sample, connect with LabSphere to discuss your requirements.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <button type="button" class="ls-btn ls-btn-primary" data-ls-open-testing>
+                  <span>Submit Testing Request</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </button>
+                <a href="contact.html" class="ls-btn ls-btn-outline-light">
+                  <span>Contact Our Team</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-5">
+              <div class="lse-hero-frame" style="border-radius:var(--radius-lg);">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Micropipette_in_action.jpg?width=900"
+                  alt="Precision micropipette laboratory sample handling" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Equipment Information Modal -->
+  <div class="modal fade" id="lsEquipmentModal" tabindex="-1" aria-labelledby="eqModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content ls-modal-content">
+        <div class="modal-header ls-modal-header">
+          <div>
+            <span class="ls-category-tag mb-1" id="eqModalCat">Category</span>
+            <h5 class="modal-title fw-bold mb-0" id="eqModalTitle">Instrument Name</h5>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body p-4">
+          <div class="lse-modal-img">
+            <img id="eqModalImg" src="" alt="Instrument photograph">
+          </div>
+          <h6 class="fw-bold mb-1">Instrument Overview</h6>
+          <p class="small text-secondary mb-3" id="eqModalOverview"></p>
+          <h6 class="fw-bold mb-1">General Scientific Purpose</h6>
+          <p class="small text-secondary mb-3" id="eqModalPurpose"></p>
+          <h6 class="fw-bold mb-1">Relevant Laboratory Application</h6>
+          <p class="small text-secondary mb-4" id="eqModalApp"></p>
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 pt-3 border-top"
+            style="border-color: var(--border-subtle) !important;">
+            <a href="service.html" id="eqModalServiceLink" class="ls-service-link">Explore Related Service →</a>
+            <button type="button" class="ls-btn ls-btn-primary" data-bs-dismiss="modal" data-ls-open-testing>Submit
+              Testing Request</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Reusable Footer Mount -->
+  <div id="ls-footer-mount"></div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="ls-back-to-top" id="lsBackToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Reusable Components & Controllers -->
+  <script src="js/testing-request.js"></script>
+  <script src="components/navbar.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/equipments.js"></script>
+</body>
+
+</html>

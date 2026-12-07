@@ -1,0 +1,165 @@
+/* ==========================================================================
+   LabSphere - Reusable Footer Styles
+   ========================================================================== */
+
+.ls-footer {
+  background: linear-gradient(180deg, #0A2033 0%, #061421 100%);
+  color: #C4D5E3;
+  padding-top: 4.5rem;
+  padding-bottom: 2rem;
+  position: relative;
+  border-top: 1px solid rgba(69, 184, 176, 0.2);
+}
+
+.ls-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-family: var(--font-heading);
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 1rem;
+}
+
+.ls-footer-tagline {
+  color: #9FB5C7;
+  font-size: 0.94rem;
+  max-width: 34ch;
+  margin-bottom: 1.5rem;
+}
+
+.ls-footer-heading {
+  font-family: var(--font-heading);
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #FFFFFF;
+  margin-bottom: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.ls-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.ls-footer-links a,
+.ls-footer-links button {
+  background: none;
+  border: none;
+  padding: 0;
+  color: #A8BDCE;
+  font-size: 0.92rem;
+  text-align: start;
+  cursor: pointer;
+  transition: color 0.25s ease, transform 0.25s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.ls-footer-links a:hover,
+.ls-footer-links button:hover {
+  color: var(--ls-aqua);
+  transform: translateX(3px);
+}
+
+[dir="rtl"] .ls-footer-links a:hover,
+[dir="rtl"] .ls-footer-links button:hover {
+  transform: translateX(-3px);
+}
+
+.ls-footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.9rem;
+  color: #A8BDCE;
+  margin-bottom: 0.8rem;
+}
+
+.ls-footer-contact-item svg {
+  color: var(--ls-aqua);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.ls-footer-contact-item a:hover {
+  color: var(--ls-aqua);
+}
+
+.ls-newsletter-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.ls-newsletter-input {
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(69, 184, 176, 0.28);
+  color: #FFFFFF;
+  border-radius: 50px;
+  padding: 0.72rem 1.15rem;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.ls-newsletter-input::placeholder {
+  color: #8CA5B8;
+}
+
+.ls-newsletter-input:focus {
+  border-color: var(--ls-aqua);
+  background: rgba(255, 255, 255, 0.11);
+}
+
+.ls-social-row {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.ls-social-link {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(69, 184, 176, 0.28);
+  background: rgba(255, 255, 255, 0.04);
+  color: #D2E3EE;
+  display: grid;
+  place-items: center;
+  transition: var(--transition-smooth);
+}
+
+.ls-social-link:hover {
+  background: var(--ls-teal);
+  border-color: var(--ls-aqua);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.ls-footer-bottom {
+  margin-top: 3.25rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-size: 0.85rem;
+  color: #8EA4B6;
+}
+
+.ls-footer-legal {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.ls-footer-legal a:hover {
+  color: var(--ls-aqua);
+}

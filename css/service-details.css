@@ -1,0 +1,228 @@
+/* ==========================================================================
+   LabSphere - Reusable Service Details Page Styles
+   ========================================================================== */
+
+.lsd-hero {
+  position: relative;
+  padding-top: 8.5rem;
+  padding-bottom: 5.5rem;
+  background: linear-gradient(135deg, #061421 0%, #102D46 58%, #087F8C 100%);
+  color: #FFFFFF;
+  overflow: hidden;
+}
+
+.lsd-hero-title {
+  font-size: clamp(2.25rem, 4.2vw, 3.85rem);
+  font-weight: 700;
+  color: #FFFFFF;
+  line-height: 1.1;
+  margin-bottom: 1.25rem;
+}
+
+.lsd-hero-frame {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid rgba(69, 184, 176, 0.4);
+  box-shadow: 0 26px 58px rgba(0, 0, 0, 0.45);
+  aspect-ratio: 16 / 10.5;
+}
+
+.lsd-hero-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.lsd-overview-img {
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  aspect-ratio: 4 / 3.2;
+}
+
+.lsd-overview-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Section 3: Significance Cards */
+.lsd-imp-card {
+  padding: 1.75rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  height: 100%;
+  transition: var(--transition-smooth);
+}
+
+.lsd-imp-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--ls-teal);
+  box-shadow: var(--shadow-card);
+}
+
+.lsd-imp-line {
+  width: 40px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--ls-teal), var(--ls-aqua));
+  margin-bottom: 1rem;
+  transition: width 0.35s ease;
+}
+
+.lsd-imp-card:hover .lsd-imp-line {
+  width: 68px;
+}
+
+/* Section 4: Applications Grid */
+.lsd-app-card {
+  padding: 1.55rem 1.65rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+  border-inline-start: 3px solid var(--ls-teal);
+  height: 100%;
+  transition: var(--transition-smooth);
+}
+
+[data-theme="dark"] .lsd-app-card {
+  border-inline-start-color: var(--ls-aqua);
+}
+
+.lsd-app-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-soft);
+}
+
+/* Section 5: Laboratory Methodology (Interactive 4-Stage Flow) */
+.lsd-method-section {
+  background: linear-gradient(160deg, #081B2B 0%, #102D46 65%, #0B253A 100%);
+  color: #FFFFFF;
+}
+
+.lsd-method-section h2,
+.lsd-method-section h3 {
+  color: #FFFFFF;
+}
+
+.lsd-process-card {
+  padding: 1.6rem;
+  border-radius: var(--radius-lg);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(69, 184, 176, 0.24);
+  height: 100%;
+  transition: var(--transition-smooth);
+}
+
+.lsd-process-card:hover {
+  background: rgba(69, 184, 176, 0.14);
+  border-color: var(--ls-aqua);
+  transform: translateY(-4px);
+}
+
+.lsd-process-num {
+  display: inline-grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgba(69, 184, 176, 0.2);
+  border: 1.5px solid var(--ls-aqua);
+  color: var(--ls-aqua);
+  font-family: var(--font-heading);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.lsd-process-card p {
+  color: #C2D5E3;
+  font-size: 0.92rem;
+  margin-bottom: 0;
+}
+
+/* Section 6: Benefits */
+.lsd-benefit-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 1.65rem;
+  border-radius: var(--radius-lg);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-soft);
+  height: 100%;
+  transition: var(--transition-smooth);
+}
+
+.lsd-benefit-card:hover {
+  border-color: var(--ls-teal);
+  transform: translateY(-4px);
+}
+
+.lsd-benefit-num {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1.5px var(--ls-teal);
+  flex-shrink: 0;
+}
+
+[data-theme="dark"] .lsd-benefit-num {
+  -webkit-text-stroke-color: var(--ls-aqua);
+}
+
+/* Section 7: Sample Information */
+.lsd-sample-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.lsd-sample-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-body);
+}
+
+.lsd-sample-dot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(8, 127, 140, 0.14);
+  color: var(--ls-teal);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+[data-theme="dark"] .lsd-sample-dot {
+  background: rgba(69, 184, 176, 0.18);
+  color: var(--ls-aqua);
+}
+
+/* Not Found Fallback */
+.lsd-not-found {
+  padding-top: 10rem;
+  padding-bottom: 6rem;
+  text-align: center;
+}
+
+@media (max-width: 991.98px) {
+  .lsd-hero {
+    padding-top: 7rem;
+    padding-bottom: 4rem;
+  }
+}

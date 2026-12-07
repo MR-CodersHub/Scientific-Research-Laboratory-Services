@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="LabSphere Journal Article — Scientific perspectives, laboratory insights, and analytical knowledge.">
+  <title>Article | LabSphere Journal</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Sora & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Shared LabSphere Stylesheets + Blog & Blog Details Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/service.css">
+  <link rel="stylesheet" href="css/blog.css">
+  <link rel="stylesheet" href="css/blog-details.css">
+
+  <!-- Apply saved theme & direction before paint -->
+  <script src="js/theme.js"></script>
+  <script src="js/direction.js"></script>
+</head>
+<body>
+  <!-- Page Loader -->
+  <div class="ls-page-loader" id="lsPageLoader" aria-hidden="true">
+    <div class="ls-loader-orbit"></div>
+  </div>
+
+  <!-- Reusable Navbar Mount (Blog Active) -->
+  <div id="ls-navbar-mount" data-active-page="blog"></div>
+
+  <!-- Not Found Fallback -->
+  <section class="lsd-not-found d-none" id="bdNotFound">
+    <div class="container">
+      <span class="ls-eyebrow">ARTICLE NOT FOUND</span>
+      <h1 class="ls-section-title mb-3">Requested Scientific Article Not Found</h1>
+      <p class="ls-section-desc mx-auto mb-4">
+        The article identifier in the URL could not be matched. Please return to the Blog page to browse our scientific articles.
+      </p>
+      <a href="blog.html" class="ls-btn ls-btn-primary">
+        <span>Back to Blog</span>
+        <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Dynamic Article Content -->
+  <main id="bdContent">
+    <!-- Section 1: Dynamic Article Hero -->
+    <section class="lsbd-hero">
+      <div class="ls-hero-grid-overlay" aria-hidden="true"></div>
+      <div class="container position-relative" style="z-index: 3;">
+        <nav class="mb-3 small" aria-label="Breadcrumb" style="font-family:var(--font-heading);color:#A8C2D4;">
+          <a href="index.html" style="color:var(--ls-aqua);">Home</a>
+          <span class="mx-2">/</span>
+          <a href="blog.html" style="color:var(--ls-aqua);">Blog</a>
+          <span class="mx-2">/</span>
+          <span id="bdBreadcrumbCurrent">Article</span>
+        </nav>
+
+        <span class="ls-category-tag" id="bdCategory">Science</span>
+        <h1 class="lsbd-hero-title" id="bdTitle">Article Title</h1>
+        <p class="ls-hero-desc mb-4" id="bdExcerpt"></p>
+
+        <div class="lsbd-meta-bar">
+          <span>By <strong id="bdAuthor" class="text-white">LabSphere Editorial Team</strong></span>
+          <span id="bdPublishedDate" class="d-none"></span>
+          <span id="bdReadingTime">5 min read</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Article Cover Image -->
+    <section class="lsbd-cover-wrap">
+      <div class="container">
+        <div class="lsbd-cover-frame ls-reveal">
+          <img id="bdCoverImage" src="assets/images/service-chemical.jpg" alt="Scientific article cover">
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Article Content + Sidebar -->
+    <section class="ls-section" id="bd-article-section" data-ls-deco="hex">
+      <div class="container">
+        <div class="row g-5">
+          <!-- Main Reading Column -->
+          <div class="col-lg-8">
+            <article class="lsbd-article-body">
+              <p class="lsbd-intro" id="bdIntro"></p>
+              <div id="bdSectionsWrap"></div>
+
+              <div class="lsbd-conclusion-box">
+                <span class="ls-eyebrow mb-2">CONCLUSION</span>
+                <p class="mb-0" id="bdConclusion"></p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Sidebar: TOC, Key Takeaways, Share -->
+          <div class="col-lg-4">
+            <aside class="position-sticky" style="top: 6rem;">
+              <div class="lsbd-sidebar-card">
+                <h2 class="h6 text-uppercase mb-3" style="letter-spacing:0.1em;color:var(--ls-teal);">Table of Contents</h2>
+                <ul class="lsbd-toc-list" id="bdTocList"></ul>
+              </div>
+
+              <div class="lsbd-sidebar-card">
+                <h2 class="h6 text-uppercase mb-3" style="letter-spacing:0.1em;color:var(--ls-teal);">Key Takeaways</h2>
+                <ul class="ps-3 mb-0" id="bdSidebarTakeaways"></ul>
+              </div>
+
+              <div class="lsbd-sidebar-card">
+                <h2 class="h6 text-uppercase mb-3" style="letter-spacing:0.1em;color:var(--ls-teal);">Share Article</h2>
+                <div class="d-flex flex-wrap gap-2">
+                  <button type="button" class="ls-btn ls-btn-outline-teal" id="bdCopyLink" style="padding:0.55rem 1rem;font-size:0.84rem;">Copy Link</button>
+                  <button type="button" class="ls-btn ls-btn-primary" id="bdNativeShare" style="padding:0.55rem 1rem;font-size:0.84rem;">Share</button>
+                </div>
+                <div class="small text-secondary mt-2" id="bdShareFeedback" aria-live="polite"></div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Key Takeaways Highlight -->
+    <section class="ls-section ls-section-ice" id="bd-takeaways-section" data-ls-deco="orbit">
+      <div class="container">
+        <div class="row mb-4 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow">SUMMARY INSIGHTS</span>
+            <h2 class="ls-section-title mb-0">Key Takeaways From This Article.</h2>
+          </div>
+        </div>
+        <div class="row g-3 ls-reveal" id="bdTakeawaysGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 5: Article FAQs -->
+    <section class="ls-section">
+      <div class="container">
+        <div class="row justify-content-center mb-5 ls-reveal">
+          <div class="col-lg-8 text-center">
+            <span class="ls-eyebrow">ARTICLE QUESTIONS</span>
+            <h2 class="ls-section-title mb-0">Frequently Asked Questions.</h2>
+          </div>
+        </div>
+        <div class="row justify-content-center ls-reveal">
+          <div class="col-lg-9">
+            <div class="accordion lss-accordion" id="bdFaqAccordion"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Related Articles -->
+    <section class="ls-section ls-section-ice">
+      <div class="container">
+        <div class="row mb-5 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow">CONTINUE EXPLORING</span>
+            <h2 class="ls-section-title mb-0">More Scientific Insights.</h2>
+          </div>
+        </div>
+        <div class="row g-4 ls-reveal" id="bdRelatedGrid"></div>
+      </div>
+    </section>
+
+    <!-- Section 7: Final CTA -->
+    <section class="ls-section" id="bd-cta-section" data-ls-deco="cta-net">
+      <div class="container">
+        <div class="ls-cta-band ls-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="ls-eyebrow ls-eyebrow-light">EXPLORE LABSPHERE</span>
+              <h2>Curious to Explore More About LabSphere?</h2>
+              <p>
+                Discover our laboratory services, explore our equipment and connect with our team to discuss your scientific and testing requirements.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="service.html" class="ls-btn ls-btn-primary">
+                  <span>Explore Our Services</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <button type="button" class="ls-btn ls-btn-outline-light" data-ls-open-testing>
+                  <span>Submit Testing Request</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="ls-cta-illustration">
+                <div class="ls-tube-stage">
+                  <span class="ls-tube-orbit" aria-hidden="true"></span>
+                  <span class="ls-tube-halo" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--1" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--2" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--3" aria-hidden="true"></span>
+                  <div class="ls-tube-medallion">
+                    <img src="assets/images/test-tube.png" alt="Laboratory sample test tube" class="ls-tube-img">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer Mount -->
+  <div id="ls-footer-mount"></div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="ls-back-to-top" id="lsBackToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Reusable Components & Controllers -->
+  <script src="js/testing-request.js"></script>
+  <script src="components/navbar.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/blog-data.js"></script>
+  <script src="js/blog-details.js"></script>
+</body>
+</html>

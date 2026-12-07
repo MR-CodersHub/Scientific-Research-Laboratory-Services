@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="LabSphere Laboratory Services — Chemical Analysis, Material Testing, Environmental Testing, and Sample Analysis.">
+  <title>Services | LabSphere Scientific Research &amp; Laboratory Solutions</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Sora & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Sora:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5.3.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Shared LabSphere Stylesheets + Service Styles -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/service.css">
+
+  <!-- Apply saved theme & direction before paint -->
+  <script src="js/theme.js"></script>
+  <script src="js/direction.js"></script>
+</head>
+
+<body>
+  <!-- Page Loader -->
+  <div class="ls-page-loader" id="lsPageLoader" aria-hidden="true">
+    <div class="ls-loader-orbit"></div>
+  </div>
+
+  <!-- Reusable Navbar Mount (Service Active) -->
+  <div id="ls-navbar-mount" data-active-page="service"></div>
+
+  <main>
+    <!-- ================================================================
+         Section 1: Service Hero (Symmetrical 3-Part Futuristic Composition)
+         ================================================================ -->
+    <section class="lss-hero" id="service-hero">
+      <div class="lss-hero-glow" aria-hidden="true"></div>
+      <div class="ls-hero-grid-overlay" aria-hidden="true"></div>
+      <canvas class="ls-hero-particles" id="lsHeroParticles" aria-hidden="true"></canvas>
+
+      <div class="container position-relative" style="z-index: 3;">
+        <div class="row align-items-center g-4 g-lg-4">
+          <!-- Left Scientific Image Composition -->
+          <div class="col-lg-3 col-sm-6 order-2 order-lg-1">
+            <div class="lss-side-stage lss-side-stage--left">
+              <div class="lss-side-frame">
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/Scientist_working_in_laboratory_(2).jpg?width=900"
+                  alt="Scientist performing laboratory specimen analysis" decoding="async">
+                <div class="ls-scan-line" aria-hidden="true"></div>
+              </div>
+              <div class="lss-glass-panel lss-glass-panel--left" aria-hidden="true">
+                <div class="lss-glass-head">
+                  <span class="ls-pulse-dot"></span>
+                  <span>Molecular Matrix</span>
+                </div>
+                <svg viewBox="0 0 180 48" fill="none" class="w-100" height="44">
+                  <circle cx="24" cy="24" r="6" stroke="#45B8B0" stroke-width="1.8" />
+                  <circle cx="68" cy="12" r="5" fill="#45B8B0" fill-opacity="0.8" />
+                  <circle cx="114" cy="34" r="6" stroke="#FFFFFF" stroke-width="1.6" />
+                  <circle cx="156" cy="18" r="5" fill="#087F8C" stroke="#45B8B0" stroke-width="1.5" />
+                  <path d="M30 22L63 13M73 14L109 32M120 32L151 20" stroke="#45B8B0" stroke-width="1.4"
+                    stroke-dasharray="3 3" />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Center Editorial Content -->
+          <div class="col-lg-6 order-1 order-lg-2 text-center">
+
+            <div class="d-block">
+              <div class="ls-hero-pill">
+                <span class="ls-pulse-dot" aria-hidden="true"></span>
+                <span>OUR LABORATORY SERVICES</span>
+              </div>
+            </div>
+
+            <h1 class="lss-hero-title">
+              Scientific Testing for <span class="ls-gradient-text">Deeper Understanding.</span>
+            </h1>
+
+            <p class="ls-hero-desc mx-auto">
+              Explore our laboratory testing capabilities, developed to support scientific investigation, analytical
+              evaluation and material understanding across diverse research and industrial requirements.
+            </p>
+
+            <a href="#services-list" class="ls-btn ls-btn-primary">
+              <span>Explore Our Services</span>
+              <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Right Scientific Image Composition -->
+          <div class="col-lg-3 col-sm-6 order-3">
+            <div class="lss-side-stage lss-side-stage--right">
+              <div class="lss-side-frame">
+                <img
+                  src="https://commons.wikimedia.org/wiki/Special:FilePath/A_scientist_working_in_a_laboratory.jpg?width=900"
+                  alt="Researcher operating advanced analytical laboratory equipment" decoding="async">
+                <div class="ls-scan-line" aria-hidden="true"></div>
+              </div>
+              <div class="lss-glass-panel lss-glass-panel--right" aria-hidden="true">
+                <div class="lss-glass-head">
+                  <span class="ls-pulse-dot"></span>
+                  <span>Analytical Signal</span>
+                </div>
+                <svg viewBox="0 0 180 44" fill="none" class="w-100" height="40">
+                  <path
+                    d="M4 32 C 26 32, 34 10, 52 10 C 70 10, 76 36, 96 28 C 114 20, 124 6, 144 14 C 158 20, 166 28, 176 26"
+                    stroke="#45B8B0" stroke-width="2" stroke-linecap="round" />
+                  <line x1="4" y1="38" x2="176" y2="38" stroke="rgba(255,255,255,0.2)" stroke-width="1" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 2: Service Introduction
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid" id="service-intro">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 ls-reveal">
+            <div class="lss-intro-img">
+              <img src="assets/images/about-scientist.jpg" alt="Scientist preparing laboratory sample"
+                style="object-position:center 20%;">
+            </div>
+          </div>
+
+          <div class="col-lg-6 ls-reveal">
+            <span class="ls-eyebrow">WHAT WE OFFER</span>
+            <h2 class="ls-section-title">Specialized Laboratory Capabilities. Structured Scientific Evaluation.</h2>
+            <p class="ls-section-desc">
+              Every sample presents a different scientific question. Our laboratory service categories address distinct
+              testing and analytical requirements through appropriate investigation and evaluation approaches.
+            </p>
+
+            <div class="ls-highlight-list mb-0">
+              <div class="ls-highlight-item">
+                <span class="ls-highlight-dot">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </span>
+                <span>Analytical Investigation</span>
+              </div>
+              <div class="ls-highlight-item">
+                <span class="ls-highlight-dot">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </span>
+                <span>Material Evaluation</span>
+              </div>
+              <div class="ls-highlight-item">
+                <span class="ls-highlight-dot">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </span>
+                <span>Environmental Assessment</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 3: Our Four Laboratory Services
+         ================================================================ -->
+    <section class="ls-section ls-section-ice" id="services-list" data-ls-deco="network">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-5 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">EXPLORE OUR SERVICES</span>
+            <h2 class="ls-section-title mb-2">Find the Right Testing Approach.</h2>
+          </div>
+          <div class="col-lg-5">
+            <p class="ls-section-desc mb-0">
+              Discover the different areas of laboratory investigation available through LabSphere.
+            </p>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <!-- 01 Chemical Analysis -->
+          <div class="col-lg-6 ls-reveal">
+            <article class="lss-card" data-lss-card-url="service-details.html?id=chemical-analysis">
+              <div class="lss-card-media">
+                <img src="assets/images/service-chemical.jpg" alt="Chemical Analysis laboratory testing">
+                <span class="lss-card-num">01</span>
+              </div>
+              <div class="lss-card-body">
+                <div><span class="ls-category-tag">Analytical Chemistry</span></div>
+                <h3 class="h4 mb-2">Chemical Analysis</h3>
+                <p>Explore chemical composition, purity and relevant properties through systematic analytical
+                  examination.</p>
+                <a href="service-details.html?id=chemical-analysis" class="ls-service-link">
+                  <span>View Details</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 02 Material Testing -->
+          <div class="col-lg-6 ls-reveal">
+            <article class="lss-card" data-lss-card-url="service-details.html?id=material-testing">
+              <div class="lss-card-media">
+                <img src="assets/images/service-material.jpg" alt="Material Testing specimen evaluation">
+                <span class="lss-card-num">02</span>
+              </div>
+              <div class="lss-card-body">
+                <div><span class="ls-category-tag">Materials Science</span></div>
+                <h3 class="h4 mb-2">Material Testing</h3>
+                <p>Understand material characteristics, physical properties and performance-related behaviour through
+                  laboratory evaluation.</p>
+                <a href="service-details.html?id=material-testing" class="ls-service-link">
+                  <span>View Details</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 03 Environmental Testing -->
+          <div class="col-lg-6 ls-reveal">
+            <article class="lss-card" data-lss-card-url="service-details.html?id=environmental-testing">
+              <div class="lss-card-media">
+                <img src="assets/images/service-environmental.jpg" alt="Environmental Testing water and soil samples">
+                <span class="lss-card-num">03</span>
+              </div>
+              <div class="lss-card-body">
+                <div><span class="ls-category-tag">Environmental Science</span></div>
+                <h3 class="h4 mb-2">Environmental Testing</h3>
+                <p>Examine environmental samples such as water and soil to support scientific assessment and
+                  environmental quality investigations.</p>
+                <a href="service-details.html?id=environmental-testing" class="ls-service-link">
+                  <span>View Details</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- 04 Sample Analysis -->
+          <div class="col-lg-6 ls-reveal">
+            <article class="lss-card" data-lss-card-url="service-details.html?id=sample-analysis">
+              <div class="lss-card-media">
+                <img src="assets/images/service-sample.jpg" alt="Sample Analysis preparation and evaluation">
+                <span class="lss-card-num">04</span>
+              </div>
+              <div class="lss-card-body">
+                <div><span class="ls-category-tag">Analytical Services</span></div>
+                <h3 class="h4 mb-2">Sample Analysis</h3>
+                <p>Examine submitted samples through appropriate preparation, systematic observation and analytical
+                  evaluation.</p>
+                <a href="service-details.html?id=sample-analysis" class="ls-service-link">
+                  <span>View Details</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 4: Choosing the Appropriate Testing Category
+         ================================================================ -->
+    <section class="ls-section lss-selector-section" id="category-selector" data-ls-deco="orbit">
+      <div class="container">
+        <div class="row mb-5 ls-reveal">
+          <div class="col-lg-8">
+            <span class="ls-eyebrow ls-eyebrow-light">FIND YOUR TESTING CATEGORY</span>
+            <h2 class="ls-section-title mb-3">Start With the Right Scientific Question.</h2>
+            <p class="ls-section-desc mb-0" style="color:#C2D5E3;">
+              Understanding the nature of your sample and testing objective helps identify a suitable laboratory
+              investigation.
+            </p>
+          </div>
+        </div>
+
+        <div class="row align-items-center g-4 ls-reveal">
+          <div class="col-lg-5 d-flex flex-column gap-3">
+            <button type="button" class="lss-selector-btn is-active" data-lss-select="chemical-analysis">
+              <span><strong>01.</strong> Chemical Analysis</span>
+              <svg class="ls-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+            <button type="button" class="lss-selector-btn" data-lss-select="material-testing">
+              <span><strong>02.</strong> Material Testing</span>
+              <svg class="ls-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+            <button type="button" class="lss-selector-btn" data-lss-select="environmental-testing">
+              <span><strong>03.</strong> Environmental Testing</span>
+              <svg class="ls-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+            <button type="button" class="lss-selector-btn" data-lss-select="sample-analysis">
+              <span><strong>04.</strong> Sample Analysis</span>
+              <svg class="ls-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="lss-selector-preview">
+              <div class="lss-selector-img">
+                <img id="lssPreviewImg" src="assets/images/service-chemical.jpg" alt="Chemical Analysis">
+              </div>
+              <span class="ls-category-tag" id="lssPreviewCat">Analytical Chemistry</span>
+              <h3 class="h4 mb-2" id="lssPreviewTitle">Chemical Analysis</h3>
+              <p class="mb-4" id="lssPreviewDesc" style="color:#C9DAE6;">
+                Explore chemical composition, purity and relevant properties through systematic analytical examination.
+              </p>
+              <a href="service-details.html?id=chemical-analysis" id="lssPreviewLink" class="ls-btn ls-btn-primary">
+                <span>View Service Details</span>
+                <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 5: How to Request a Laboratory Test
+         ================================================================ -->
+    <section class="ls-section ls-sci-grid" id="how-to-request" data-ls-deco="nodes">
+      <div class="container">
+        <div class="row justify-content-between align-items-end mb-5 ls-reveal">
+          <div class="col-lg-7">
+            <span class="ls-eyebrow">GET STARTED</span>
+            <h2 class="ls-section-title mb-0">From Testing Requirement to Laboratory Enquiry.</h2>
+          </div>
+          <div class="col-lg-auto mt-3 mt-lg-0">
+            <button type="button" class="ls-btn ls-btn-primary" data-ls-open-testing>
+              <span>Submit Testing Request</span>
+              <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-3 col-md-6 ls-reveal">
+            <div class="lss-step-card">
+              <span class="lss-step-num">01</span>
+              <h3 class="h5 mb-2">Select a Service</h3>
+              <p class="small text-secondary mb-0">Identify the laboratory category relevant to your requirement.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 ls-reveal">
+            <div class="lss-step-card">
+              <span class="lss-step-num">02</span>
+              <h3 class="h5 mb-2">Share Sample Details</h3>
+              <p class="small text-secondary mb-0">Provide information about your sample and testing objectives.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 ls-reveal">
+            <div class="lss-step-card">
+              <span class="lss-step-num">03</span>
+              <h3 class="h5 mb-2">Submit Your Request</h3>
+              <p class="small text-secondary mb-0">Send the enquiry through our testing request form.</p>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 ls-reveal">
+            <div class="lss-step-card">
+              <span class="lss-step-num">04</span>
+              <h3 class="h5 mb-2">Enquiry Review</h3>
+              <p class="small text-secondary mb-0">The submitted information can be reviewed by the laboratory team.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 6: Frequently Asked Questions
+         ================================================================ -->
+    <section class="ls-section ls-section-ice" id="service-faq">
+      <div class="container">
+        <div class="row justify-content-center mb-5 ls-reveal">
+          <div class="col-lg-8 text-center">
+            <span class="ls-eyebrow">SERVICE INFORMATION</span>
+            <h2 class="ls-section-title mb-0">Questions About Our Laboratory Services?</h2>
+          </div>
+        </div>
+
+        <div class="row justify-content-center ls-reveal">
+          <div class="col-lg-9">
+            <div class="accordion lss-accordion" id="serviceFaqAccordion">
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#sFaq1"
+                    aria-expanded="true">
+                    How do I select the appropriate testing category?
+                  </button>
+                </h3>
+                <div id="sFaq1" class="accordion-collapse collapse show" data-bs-parent="#serviceFaqAccordion">
+                  <div class="accordion-body">
+                    Review the four service categories—Chemical Analysis, Material Testing, Environmental Testing, and
+                    Sample Analysis—or use the interactive category selector above to match your sample type and
+                    objective.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sFaq2">
+                    What information should I provide when submitting a testing request?
+                  </button>
+                </h3>
+                <div id="sFaq2" class="accordion-collapse collapse" data-bs-parent="#serviceFaqAccordion">
+                  <div class="accordion-body">
+                    Provide your contact details, testing category, sample name or identifier, number of samples,
+                    preferred date, and a brief summary of your testing objectives.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sFaq3">
+                    Can I submit multiple sample requirements?
+                  </button>
+                </h3>
+                <div id="sFaq3" class="accordion-collapse collapse" data-bs-parent="#serviceFaqAccordion">
+                  <div class="accordion-body">
+                    Yes. You can specify the total number of samples in the Testing Request form and outline each
+                    requirement in the description or an attached document.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sFaq4">
+                    Why is sample information important?
+                  </button>
+                </h3>
+                <div id="sFaq4" class="accordion-collapse collapse" data-bs-parent="#serviceFaqAccordion">
+                  <div class="accordion-body">
+                    Accurate sample context helps our laboratory team understand the specimen's physical state, handling
+                    needs, and the most suitable analytical approach.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sFaq5">
+                    Can I enquire about a specific testing requirement?
+                  </button>
+                </h3>
+                <div id="sFaq5" class="accordion-collapse collapse" data-bs-parent="#serviceFaqAccordion">
+                  <div class="accordion-body">
+                    Yes. Use the Testing Requirements field in the request form to describe any specific parameters or
+                    investigative goals you would like our team to review.
+                  </div>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sFaq6">
+                    How can I contact LabSphere for research collaboration?
+                  </button>
+                </h3>
+                <div id="sFaq6" class="accordion-collapse collapse" data-bs-parent="#serviceFaqAccordion">
+                  <div class="accordion-body">
+                    You can reach out directly through the Contact page or submit an initial enquiry via the Testing
+                    Request modal.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         Section 7: Service CTA
+         ================================================================ -->
+    <section class="ls-section" id="service-cta" data-ls-deco="cta-net">
+      <div class="container">
+        <div class="ls-cta-band ls-reveal">
+          <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+              <span class="ls-eyebrow ls-eyebrow-light">LABORATORY ENQUIRY</span>
+              <h2>Have a Testing Requirement in Mind?</h2>
+              <p>
+                Explore our laboratory capabilities or share your sample requirements with LabSphere to begin your
+                testing enquiry.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <button type="button" class="ls-btn ls-btn-primary" data-ls-open-testing>
+                  <span>Submit Testing Request</span>
+                  <svg class="ls-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                  </svg>
+                </button>
+                <a href="contact.html" class="ls-btn ls-btn-outline-light">
+                  <span>Contact Our Team</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="col-lg-4">
+              <div class="ls-cta-illustration">
+                <div class="ls-tube-stage">
+                  <span class="ls-tube-orbit" aria-hidden="true"></span>
+                  <span class="ls-tube-halo" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--1" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--2" aria-hidden="true"></span>
+                  <span class="ls-tube-bubble ls-tube-bubble--3" aria-hidden="true"></span>
+                  <div class="ls-tube-medallion">
+                    <img src="assets/images/test-tube.png" alt="Laboratory sample test tube" class="ls-tube-img">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reusable Footer Mount -->
+  <div id="ls-footer-mount"></div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="ls-back-to-top" id="lsBackToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+  <!-- Bootstrap 5.3.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- Reusable Components & Controllers -->
+  <script src="js/testing-request.js"></script>
+  <script src="components/navbar.js"></script>
+  <script src="components/footer.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/service-data.js"></script>
+  <script src="js/service.js"></script>
+</body>
+
+</html>
